@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:40:41Z",
+  "generated_at": "2026-11-30T21:40:43Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -490,29 +490,6 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
-      "id": "a6IPx0000000s6rMAA",
-      "city": "Almelo",
-      "title": "Woonruimte in Almelo 115 m²",
-      "size_m2": "115",
-      "image_url": "https://p.sharinpix.com/3/29fbd1a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhkMjVmZDRhLWNlYjQtNGEyZC1iMjJiLWYwNWY3MjI5MWRlNC90aHVtYm5haWxzL2Z1bGwtZjNjYzdjMzU0ZDMuanBn/img_6301.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000s6rMAA",
-      "lat": 52.3510497,
-      "lng": 6.6526844,
-      "price_text": "€498,20",
-      "description": "In Almelo hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 115 m2 beschikt over 3 slaapkamers, keuken, tuin en een badkamer. De woning ligt op fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €498,20 exclusief G/W/L en €9,98 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via zwolle@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/29fbd1a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhkMjVmZDRhLWNlYjQtNGEyZC1iMjJiLWYwNWY3MjI5MWRlNC90aHVtYm5haWxzL2Z1bGwtZjNjYzdjMzU0ZDMuanBn/img_6301.jpeg",
-        "https://p.sharinpix.com/3/37558e1/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY1MWViOTY3LTdhMDctNDU2NC1iMmJjLTUxOThjOGY5MTRlZC90aHVtYm5haWxzL2Z1bGwtNWY3ZjkzMDU0OWIuanBn/img_6303.jpeg",
-        "https://p.sharinpix.com/3/8c87e63/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Y3ODhhNTYwLTU1YTEtNGY5ZC04MGM1LWFiNzI4ZTI2ZDI0OC90aHVtYm5haWxzL2Z1bGwtZjQxZmFmZmE5ODQuanBn/img_6282.jpeg",
-        "https://p.sharinpix.com/3/844f085/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzIyNzNmZWI0LWYyZGItNGYyOC05NjNiLTljMGFiMTE2MTZkNS90aHVtYm5haWxzL2Z1bGwtZjY1NGQyMzU1YWIuanBn/img_6284.jpeg",
-        "https://p.sharinpix.com/3/3e85451/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2ZiNTIwNDljLWY0NDQtNDQzMi05YWY0LTY2ZDQ2NDZkNDg4Ny90aHVtYm5haWxzL2Z1bGwtM2I1MDAxODE4OWIuanBn/img_6310.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 108.3,
-      "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
       "id": "a6IPx0000000sObMAI",
       "city": "Rhenen",
       "title": "Woonruimte in Rhenen 69 m²",
@@ -691,6 +668,32 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
+      "id": "a6IPx00000017VhMAI",
+      "city": "Nijmegen",
+      "title": "Woonruimte in Nijmegen 85 m²",
+      "size_m2": "85",
+      "image_url": "https://p.sharinpix.com/3/3f13b7b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkwN2U3ODgyLTUyZjItNGI4NS1iOGRlLWRkMzZiMzg2MDQ5ZS90aHVtYm5haWxzL2Z1bGwtNmFhZmRlZWI4YTguanBn/img_1012.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx00000017VhMAI",
+      "lat": 51.82739240000001,
+      "lng": 5.8108584,
+      "price_text": "€580",
+      "description": "In Nijmegen hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. 4 kamer woning van ca. 85 m2 beschikt over 2 slaapkamers, keuken, badkamer, apart toilet, en balkon. De woningen liggen op ca. 10 minuten lopen van het centrum van Nijmegen met diverse winkels, supermarkten en openbaar vervoer. In de buurt is er voldoende gratis parkeergelegenheid. De maandelijkse huur bedraagt €580 exclusief G/W/L en €76,99 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Arnhem via arnhem@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/3f13b7b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkwN2U3ODgyLTUyZjItNGI4NS1iOGRlLWRkMzZiMzg2MDQ5ZS90aHVtYm5haWxzL2Z1bGwtNmFhZmRlZWI4YTguanBn/img_1012.jpeg",
+        "https://p.sharinpix.com/3/48d450a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzVmYjBkNTI5LWY5MWYtNDk4Ny04MDQ4LTliMDU2ODVmMjUzNS90aHVtYm5haWxzL2Z1bGwtNGFjZGRhODM4YjAuanBn/img_1007.jpeg",
+        "https://p.sharinpix.com/3/c8a9238/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzUwYTJhNWY0LWU0YjktNGEyOC04MjQyLTMwMDZhOTBkMzdhZC90aHVtYm5haWxzL2Z1bGwtYmQ2YTNlYzZkYWIuanBn/img_1008.jpeg",
+        "https://p.sharinpix.com/3/3432e49/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2U0YzA5NTMwLTdkN2UtNGYyMC04ZjMxLTBiZDZjZWEzNjE2Ni90aHVtYm5haWxzL2Z1bGwtYjE5YWJlZjExNGYuanBn/img_1036.jpeg",
+        "https://p.sharinpix.com/3/867a336/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzk0NzFlMDIxLTUxMTktNGU0Mi1hMjgzLTI5OThlZDQyNGNmOC90aHVtYm5haWxzL2Z1bGwtNmUxMTY1NTk5MzUuanBn/img_1032.jpeg",
+        "https://p.sharinpix.com/3/d739a0d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ4ZjViMDE0LTM0OTUtNDVlNC1iMWIzLTIwYmE2MDA0OTUyNi90aHVtYm5haWxzL2Z1bGwtZjJjNjA5MTdmMWEuanBn/img_1024.jpeg",
+        "https://p.sharinpix.com/3/0e65bab/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzczYjY0ODNmLWM4NTUtNGEzOS1iY2U2LTI1MDQ0NTNhZGI2Yi90aHVtYm5haWxzL2Z1bGwtZmIxZTY1NDIyYzUuanBn/img_1020.jpeg",
+        "https://p.sharinpix.com/3/87bcdc6/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzBlYjg3NTNkLTUwNTMtNGE2Ni04MjM2LWU0NjE3NTVkODhhZi90aHVtYm5haWxzL2Z1bGwtZGYyMmQxMmNkYTguanBn/img_1017.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 55.6,
+      "interesting": false,
+      "first_seen": "2026-11-30T21:40:43Z"
+    },
+    {
       "id": "a6IPx00000018LJMAY",
       "city": "Hardenberg",
       "title": "Woonruimte in Hardenberg 108 m²",
@@ -845,30 +848,11 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
-      "id": "a6IPx0000001I9NMAU",
-      "city": "Almelo",
-      "title": "Woonruimte in Almelo",
-      "size_m2": "",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001I9NMAU",
-      "lat": 52.3510456,
-      "lng": 6.653253599999999,
-      "price_text": "€498,20",
-      "description": "In Almelo hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 115 m2 beschikt over 3 slaapkamers, keuken, tuin en een badkamer. De woning ligt op fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €498,20 exclusief G/W/L en €9,98 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via zwolle@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "/servlet/servlet.FileDownload?file=null"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 108.3,
-      "interesting": false,
-      "first_seen": "2026-11-24T18:24:10Z"
-    },
-    {
       "id": "a6IPx0000001KKrMAM",
       "city": "Millingen aan de Rijn",
       "title": "Woonruimte in Millingen aan de Rijn 72 m²",
       "size_m2": "72",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "image_url": "https://p.sharinpix.com/3/e409d5e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNiMWMzZGY0LWE1ZDMtNDhkNC1iYThhLTlmMTE3ZmExNGRjZi90aHVtYm5haWxzL2Z1bGwtZjc5OTE0YzRhNDAuanBn/img_5888.jpeg",
       "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001KKrMAM",
       "lat": 51.8614192,
       "lng": 6.0517446,
@@ -932,6 +916,29 @@
       "distance_km": 81.0,
       "interesting": false,
       "first_seen": "2026-11-24T18:24:10Z"
+    },
+    {
+      "id": "a6IPx0000001QmrMAE",
+      "city": "Eefde",
+      "title": "Woonruimte in Eefde 85 m²",
+      "size_m2": "85",
+      "image_url": "https://p.sharinpix.com/3/70c0ee2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YzZjg5MWZkLWRmNWYtNGJiNS05YzU4LWY3NWQ1ZDVjZGZmNy90aHVtYm5haWxzL2Z1bGwtMzllZDg0Mzk4ZGIuanBn/img_0951.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001QmrMAE",
+      "lat": 52.1644904,
+      "lng": 6.2307654,
+      "price_text": "€ 400,",
+      "description": "In Eefde hebben wij een nette eengezinswoning beschikbaar op basis van tijdelijke verhuur. De woning beschikt over twee slaapkamers en heeft een praktische en ruime indeling. Op de begane grond bevindt zich de entree met een apart toilet. Vanuit de entree kom je in de ruime, gezamenlijke woonkamer, die aansluit op de keuken. Aangrenzend aan de keuken bevindt zich een bijkeuken. Daarnaast zijn er 2 slaapkamers ter beschikking De woning ligt in een rustige, prettige woonomgeving in Eefde, op korte afstand van het dorpscentrum. In de nabije omgeving vind je diverse voorzieningen, waaronder een supermarkt, een bakker en andere lokale winkels. Ook zijn er bushaltes op korte afstand. Daarnaast ligt de stad Zutphen op slechts enkele minuten rijden of fietsen, waar je terechtkunt voor een uitgebreider aanbod aan winkels, horeca en overige voorzieningen. De maandelijkse huur bedraagt € 400,- exclusief gas, water en licht (G/W/L). Voor meer informatie kun je contact opnemen met ons kantoor in Arnhem via Arnhem@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/70c0ee2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YzZjg5MWZkLWRmNWYtNGJiNS05YzU4LWY3NWQ1ZDVjZGZmNy90aHVtYm5haWxzL2Z1bGwtMzllZDg0Mzk4ZGIuanBn/img_0951.jpeg",
+        "https://p.sharinpix.com/3/734cc96/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhiMzIxYTVhLTNlNWQtNDBjNS05MjM5LTI2YzhhOWI2ZGM4YS90aHVtYm5haWxzL2Z1bGwtN2RhYmY3ODdhMzEuanBn/img_0953.jpeg",
+        "https://p.sharinpix.com/3/8bcc3eb/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YzYjA3NTMyLTZlM2QtNGE5Mi05OTRjLTQwZDA3ZWQ1MDkxYy90aHVtYm5haWxzL2Z1bGwtZWRiM2Q3ZTZiNGMuanBn/img_0977.jpeg",
+        "https://p.sharinpix.com/3/79ddf07/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzIwODU0MjVmLTlkNGQtNDQ0Zi05NDQxLTIyMmIwMGM4NTdiMy90aHVtYm5haWxzL2Z1bGwtOTNkNTFkNjE5NjQuanBn/img_0974.jpeg",
+        "https://p.sharinpix.com/3/b580c1f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzBjNTEzNjM1LWYyNmYtNDg1NS04NWQzLWI0YjYxMWFjMjMyNy90aHVtYm5haWxzL2Z1bGwtZjEyNzM1ODYxYmMuanBn/img_0972.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 76.2,
+      "interesting": false,
+      "first_seen": "2026-11-30T21:40:43Z"
     },
     {
       "id": "a6IPx0000001RUPMA2",
