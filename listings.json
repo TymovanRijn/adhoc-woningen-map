@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:01:25Z",
+  "generated_at": "2026-12-03T10:07:26Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -627,6 +627,25 @@
       "first_seen": "2026-11-13T21:25:24Z"
     },
     {
+      "id": "a6IPx00000019E9MAI",
+      "city": "Leiden",
+      "title": "Woonruimte in Leiden 25 m²",
+      "size_m2": "25",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx00000019E9MAI",
+      "lat": 52.1703112,
+      "lng": 4.4558469,
+      "price_text": "€205",
+      "description": "In Leiden krijgen wij binnenkort een fijne woonruimte beschikbaar op basis van antikraak. Deze studio woning van ca. 25 m2 beschikt over , keuken, badkamer, toilet, en een tuin, De woning ligt op 5 a 10 min loopafstand van de universiteit van Leiden. De woning ligt op loop/fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse vergoeding bedraagt €205 exclusief G/W/L en €3,60 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "/servlet/servlet.FileDownload?file=null"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 27.4,
+      "interesting": true,
+      "first_seen": "2026-12-03T10:07:26Z"
+    },
+    {
       "id": "a6IPx0000001BMPMA2",
       "city": "Valthermond",
       "title": "Woonruimte in Valthermond 98 m²",
@@ -665,6 +684,28 @@
       "distance_km": 140.5,
       "interesting": false,
       "first_seen": "2026-11-12T19:06:39Z"
+    },
+    {
+      "id": "a6IPx0000001EfFMAU",
+      "city": "Maastricht",
+      "title": "Woonruimte in Maastricht 69 m²",
+      "size_m2": "69",
+      "image_url": "https://p.sharinpix.com/3/dc8abae/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZhODViMjFhLTU0NjgtNDRjYy1hN2FkLTA5NDUwM2FmODM4OC90aHVtYm5haWxzL2Z1bGwtM2Y0OTdhOTUxNDcuanBn/01a23225-aedb-70f5-be56-a498e74e87f1.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001EfFMAU",
+      "lat": 50.8520029,
+      "lng": 5.6566158,
+      "price_text": "€400",
+      "description": "In Maastricht, in de wijk Pottenberg, hebben wij een fijne woning beschikbaar in een appartementencomplex. De woning beschikt over één slaapkamer en een ruime woonkamer met keuken. De badkamer en het toilet zijn apart van elkaar. In de woning ligt nette laminaatvloer, met uitzondering van de keuken, waar nog geen vloer ligt. De badkamer is netjes en ook het keukenblok verkeert in goede staat. De muren kunnen hier en daar wel een nieuw kleurtje gebruiken, maar verder is het een hele fijne woning! Er is een balkon met uitzicht op een grasveld en pleintje. Onderin het gebouw is er een gezamenlijke kelder met afsluitbare berging. De woning ligt op fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt Pottenberg is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €400 exclusief G/W/L en €21.45 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Maastricht via maastricht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/dc8abae/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZhODViMjFhLTU0NjgtNDRjYy1hN2FkLTA5NDUwM2FmODM4OC90aHVtYm5haWxzL2Z1bGwtM2Y0OTdhOTUxNDcuanBn/01a23225-aedb-70f5-be56-a498e74e87f1.jpeg",
+        "https://p.sharinpix.com/3/4e1f6f9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2VkN2EwOWU0LWE4ZjItNDE1NS05YzA3LWQ5YjBhOWUwOGIzMC90aHVtYm5haWxzL2Z1bGwtNzRiN2M3YWY5ZmYuanBn/01a23225-f0c6-76a9-ad84-045233784b8b.jpeg",
+        "https://p.sharinpix.com/3/99b55fb/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkxNjY1M2I5LTVjNTctNGYyNC1iNmM4LWFiYmY1ZTY0MjdiOS90aHVtYm5haWxzL2Z1bGwtOWFkMTlkZmRlZGEuanBn/01a23226-22d1-7169-9f1c-36df1261ed77.jpeg",
+        "https://p.sharinpix.com/3/6700d16/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzJjZjRiMGJiLTIzZTYtNDI4Zi1hOTM5LWMwNzQwYTBmZmRmMi90aHVtYm5haWxzL2Z1bGwtOWQ0MTlkNzc2YTEuanBn/01a23226-8a95-7228-89fe-4a494451daf5.jpeg"
+      ],
+      "ref_city": "Breda",
+      "distance_km": 101.2,
+      "interesting": false,
+      "first_seen": "2026-12-03T10:07:26Z"
     },
     {
       "id": "a6IPx0000001FWTMA2",
@@ -860,6 +901,54 @@
       "first_seen": "2026-11-27T13:26:45Z"
     },
     {
+      "id": "a6IPx0000001SIPMA2",
+      "city": "Schiedam",
+      "title": "Woonruimte in Schiedam 60 m²",
+      "size_m2": "60",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001SIPMA2",
+      "lat": 51.9230157,
+      "lng": 4.3859948,
+      "price_text": "€300",
+      "description": "In Schiedam hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 2-kamer woning van ca. 60 m2 beschikt over 1 slaapkamer, aparte keuken, prima badkamer, apart toilet, balkon en een berging. De woning ligt op loop en fietsafstand van de supermarkt, verschillende winkels en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €300 exclusief G/W/L. Voor meer informatie kun je contact opnemen met ons kantoor in Rotterdam  via rotterdam@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/d9cc84f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2I1NTIwOGNlLWRlMzYtNDFjMS1iZmRkLTBkMTU5YzBkY2MzZi90aHVtYm5haWxzL2Z1bGwtMTNmYjYxY2E5ZWYuanBn/01a231f9-b16b-72dd-a617-aaf295506b86.jpg",
+        "https://p.sharinpix.com/3/1a3194c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2I3YjI3NmE4LTA0MjgtNGNmMC04NDQ2LTg3NDM0OGM5NDA1MC90aHVtYm5haWxzL2Z1bGwtYWU1NTJiM2NkZjcuanBn/01a231f9-b16e-74f0-871f-8f18198db4ac.jpg",
+        "https://p.sharinpix.com/3/9e5ed2e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2FlNDk4MWNhLTdiNjEtNGY4MC05Nzc0LThjNzIzMzg1YzY4MC90aHVtYm5haWxzL2Z1bGwtM2UxNjM2MGUzZTIuanBn/01a231f9-b171-749e-b058-1b75058a7893.jpg",
+        "https://p.sharinpix.com/3/1fa278b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZkYjQyYTdlLTRmMTgtNDNjOC1iYjE2LTNjNGU3NDA1MzJlMS90aHVtYm5haWxzL2Z1bGwtMzE3MGIzYTNlYWYuanBn/01a231f9-b175-730a-865a-43ee33255155.jpg"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 6.3,
+      "interesting": true,
+      "first_seen": "2026-12-03T10:07:26Z"
+    },
+    {
+      "id": "a6IPx0000001TPlMAM",
+      "city": "Rijswijk",
+      "title": "Woonruimte in Rijswijk 60 m²",
+      "size_m2": "60",
+      "image_url": "https://p.sharinpix.com/3/0c542bf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzE4Y2I0MDYwLWVjYzYtNGE3YS05OTFkLWYwMjgwMGZmMDVjNi90aHVtYm5haWxzL2Z1bGwtNjE1Y2RjMTc1YWIuanBn/01a23184-d343-75fe-acb0-9bf0d78efd3e.jpg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001TPlMAM",
+      "lat": 52.04578009999999,
+      "lng": 4.3354219,
+      "price_text": "€498,20",
+      "description": "Ben jij per direct opzoek? In Rijswijk hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 60 m2 beschikt over 2 slaapkamers, keuken, badkamer, apart toilet, balkon, tuin, een berging etc. De woning ligt op loop/fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. (Optioneel: De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met Den Haag en Rotterdam. In de buurt is er voldoende parkeergelegenheid.) De maandelijkse huur bedraagt €498,20 exclusief G/W/L en €20,65 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/0c542bf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzE4Y2I0MDYwLWVjYzYtNGE3YS05OTFkLWYwMjgwMGZmMDVjNi90aHVtYm5haWxzL2Z1bGwtNjE1Y2RjMTc1YWIuanBn/01a23184-d343-75fe-acb0-9bf0d78efd3e.jpg",
+        "https://p.sharinpix.com/3/8cc5e29/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ4ZTcxODM0LTVlYjctNDZkNS04OGEzLWRmZTdhZjY5YTgzMC90aHVtYm5haWxzL2Z1bGwtMDM0YmQ5NjdmZmQuanBn/01a23184-9026-775f-b27c-483727b1b43b.jpg",
+        "https://p.sharinpix.com/3/07110fe/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzRkMjg1NDE5LTE1MTYtNDk5OS04NjM1LTBkNDg4NDYyMzkwOC90aHVtYm5haWxzL2Z1bGwtYTYwMWRkMDlhNDQuanBn/01a23184-902d-72c0-8cfc-d8366af80646.jpg",
+        "https://p.sharinpix.com/3/847aaf9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2I5ZDczOGNiLWI4OTgtNDZkNy05NzJiLTM2ZDg5NDI0NTkyMS90aHVtYm5haWxzL2Z1bGwtNmU4YTZkYjQ0YTEuanBn/01a23184-d345-76ae-b56f-4603d10a1092.jpg",
+        "https://p.sharinpix.com/3/63e8616/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2ZjOTFhN2NkLWQxZmMtNDY1Yi1hZDg4LTNlNjBlMzg2OTg5YS90aHVtYm5haWxzL2Z1bGwtNDEwZDIwOTI1YjMuanBn/01a23193-e245-73f2-bbd7-2aa073fb1cf0.jpg",
+        "https://p.sharinpix.com/3/445ecf0/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdlNzI5NjFhLTYyMzMtNDgyZC05YTgyLWNiZDIwYTEzY2U5Zi90aHVtYm5haWxzL2Z1bGwtMWRhNWZkZjI5NzkuanBn/01a23193-e24f-70dd-ba8a-d0ebb0f35813.jpg",
+        "https://p.sharinpix.com/3/094f8be/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzUyZGUxOGQ1LWQxODItNDIwYi1iOGJjLTlmZWIyOTYyNWU5Yi90aHVtYm5haWxzL2Z1bGwtNjgxZGIyOTM3MTYuanBn/01a23193-8fc0-767b-9682-1425e52df562.jpg",
+        "https://p.sharinpix.com/3/e411ad2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E0ZGM0YjUyLTdhNTctNGM2Ny1iOGU5LTE5OWM4N2YyNjUwMC90aHVtYm5haWxzL2Z1bGwtODc5NTFiOWJlZTAuanBn/01a23193-8fdb-7063-b0dd-63c5410e5fd5.jpg"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 16.6,
+      "interesting": true,
+      "first_seen": "2026-12-03T10:07:26Z"
+    },
+    {
       "id": "a6ISi0000002C57MAE",
       "city": "Rhenen",
       "title": "Woonruimte in Rhenen 74 m²",
@@ -900,6 +989,38 @@
       "distance_km": 98.9,
       "interesting": false,
       "first_seen": "2026-11-12T19:06:39Z"
+    },
+    {
+      "id": "a6ISi0000002nuHMAQ",
+      "city": "Rhenen",
+      "title": "Woonruimte in Rhenen 69 m²",
+      "size_m2": "69",
+      "image_url": "https://p.sharinpix.com/3/f7f9d00/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IzYTExZTJkLTVkN2EtNDMxYS1iMWU4LTAxODU2YjVkZjM1MS90aHVtYm5haWxzL2Z1bGwtZjJkY2I1YzcwMDYuanBn/img_2094.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000002nuHMAQ",
+      "lat": 51.96049439999999,
+      "lng": 5.5661024,
+      "price_text": "€415,",
+      "description": "Wonen in Rhenen? Dit is jouw kans! In Rhenen hebben wij meerdere leuke woonruimtes beschikbaar op basis van tijdelijke verhuur. De woningen variëren in oppervlakte van ca. 45 m² tot 70 m² en zijn deels voorzien van prima vloeren. De indeling bestaat uit een woonkamer, slaapkamer, keuken en badkamer. De woningen liggen op loopafstand van het station, supermarkt en diverse winkels. Ook zijn de uitvalswegen naar Wageningen en Veenendaal binnen enkele autominuten te bereiken. De maandelijkse huur bedraagt tussen de €415,- en €500,- exclusief nutsvoorzieningen en ca. €30,- servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Arnhem via arnhem@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/f7f9d00/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IzYTExZTJkLTVkN2EtNDMxYS1iMWU4LTAxODU2YjVkZjM1MS90aHVtYm5haWxzL2Z1bGwtZjJkY2I1YzcwMDYuanBn/img_2094.jpeg",
+        "https://p.sharinpix.com/3/be0a872/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzRmNTZmNGJjLThmZWYtNGIyMy1iMjQwLTc3MzNjYjMxMzgzYi90aHVtYm5haWxzL2Z1bGwtYzEzOGQ5NjU3ZmQuanBn/img_2093.jpeg",
+        "https://p.sharinpix.com/3/ed6d177/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzJlMmE3MzlmLTc1ZjctNGNmYy1hMjFhLWY5MDQ3M2I2MWU5MC90aHVtYm5haWxzL2Z1bGwtOTA3NGU5YWMwZDIuanBn/img_2092.jpeg",
+        "https://p.sharinpix.com/3/18ecb7a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY2YmMwOWM4LTI3NjMtNDkzNS05OTc1LTJkN2U5NzJiMjAzNS90aHVtYm5haWxzL2Z1bGwtMmEyZDBhNzQyMzUuanBn/img_2089.jpeg",
+        "https://p.sharinpix.com/3/e8b021f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzIyZjJhODcxLTFhYmEtNGFkZC05MTY3LTAxNGM5ZWJiN2EwNy90aHVtYm5haWxzL2Z1bGwtOWI4Zjk5NzUxYzMuanBn/img_2100.jpeg",
+        "https://p.sharinpix.com/3/93f766e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzc5Y2ZmZWVjLTY5Y2YtNDQ3Ni04MjMyLWFhM2M0YWFmMDRlYy90aHVtYm5haWxzL2Z1bGwtNDBlODEzYzJiMzQuanBn/img_2101.jpeg",
+        "https://p.sharinpix.com/3/ef3891f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzIwMzUwZDliLTc3ZjYtNDE0Yy04Y2I4LWYwYjg0YWVkNjg2MC90aHVtYm5haWxzL2Z1bGwtZmYzMDFhMGE0YjAuanBn/img_2107.jpeg",
+        "https://p.sharinpix.com/3/8036d81/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFhMjIxNGVlLTRjNzAtNGRhOS1iYzBmLTliOWQ5ZmE2ZjYzNy90aHVtYm5haWxzL2Z1bGwtZmM4MmRlMGM0YTEuanBn/img_2106.jpeg",
+        "https://p.sharinpix.com/3/b1ec510/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2FiYTc0MmE4LTkzNDAtNDhjZi1hMWI4LWQ2ZmJkMmYxYjA4Yy90aHVtYm5haWxzL2Z1bGwtMTIzOTU2MTIwNWYuanBn/img_2113.jpeg",
+        "https://p.sharinpix.com/3/4a138f5/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkzODA2YzRlLTI5NGMtNDYyZi1iN2I4LWVmNTI0NGY3ZWEwMi90aHVtYm5haWxzL2Z1bGwtN2FlYjUwZjZlZjcuanBn/img_2111.jpeg",
+        "https://p.sharinpix.com/3/6ef00d0/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzI5OTU5ZjdhLThjMGItNDVmNi1iZDljLTZlNWY4MWVhZGZjZS90aHVtYm5haWxzL2Z1bGwtMDRkNDBmMDRiMTYuanBn/img_2110.jpeg",
+        "https://p.sharinpix.com/3/96c8544/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2ZmMjlkMjFmLTc1ZjgtNDk2ZC04Y2RlLTRjMzdlYmE0NTA5My90aHVtYm5haWxzL2Z1bGwtMzFkZTcxY2RiZTguanBn/img_2117.jpeg",
+        "https://p.sharinpix.com/3/f79efaf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNjYTA2MGE0LTlmYTAtNDY2Mi1iMTQ2LWE2NDE5ZGVmMDRhOS90aHVtYm5haWxzL2Z1bGwtMTg3NGQxZjg4YzUuanBn/img_2116.jpeg",
+        "https://p.sharinpix.com/3/f2c608a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2EzNjJhZmY4LTU0YjktNDg1ZC1hMzkzLTQ1NTFiY2Y0NDY5OC90aHVtYm5haWxzL2Z1bGwtNGYyNTYwODkwYjEuanBn/img_2114.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 33.7,
+      "interesting": false,
+      "first_seen": "2026-12-03T10:07:26Z"
     },
     {
       "id": "a6ISi0000003CMPMA2",
@@ -1037,25 +1158,6 @@
       "distance_km": 156.9,
       "interesting": false,
       "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
-      "id": "a6ISi0000004JorMAE",
-      "city": "Den Haag",
-      "title": "Woonruimte in Den Haag 62 m²",
-      "size_m2": "62",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000004JorMAE",
-      "lat": 52.0410047,
-      "lng": 4.2503676,
-      "price_text": "€477,20",
-      "description": "In Den Haag hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 62 m2 beschikt over 3 slaapkamers, keuken, badkamer, apart toilet, balkon, een berging. De woning ligt op fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt  €477,20 exclusief G/W/L. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "/servlet/servlet.FileDownload?file=null"
-      ],
-      "ref_city": "Rotterdam",
-      "distance_km": 20.3,
-      "interesting": true,
-      "first_seen": "2026-12-01T10:12:23Z"
     },
     {
       "id": "a6ISi0000004O5NMAU",
