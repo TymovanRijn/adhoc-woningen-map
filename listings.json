@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:30:21Z",
+  "generated_at": "2026-12-16T18:17:59Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -472,30 +472,6 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
-      "id": "a6IPx0000000slBMAQ",
-      "city": "Harderwijk",
-      "title": "Woonruimte in Harderwijk 65 m²",
-      "size_m2": "65",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000slBMAQ",
-      "lat": 52.3426329,
-      "lng": 5.638509,
-      "price_text": "€ 559,65",
-      "description": "In Harderwijk hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 65 m² beschikt over 2 slaapkamers, keuken, badkamer, apart toilet en een tuin. Harderwijk is mooie en leuke stad in de provincie Gelderland. De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met Amersfoort en/of Zwolle. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt € 559,65 exclusief G/W/L en € 6,85 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via zwolle@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/803f29c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzU2NmJiZDY0LTMwMDItNDI2My1iODFkLTA1MWE0ZmRkZDRmMS90aHVtYm5haWxzL2Z1bGwtNDNhOTgyYzlkNjMuanBn/img_9253.jpeg",
-        "https://p.sharinpix.com/3/6368bd5/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2VkYWY5MDc5LWE4ODktNDRjMy1hM2MwLThiMzY0ZThkYTczYi90aHVtYm5haWxzL2Z1bGwtOTA4ZjExYTNmYjMuanBn/img_9255.jpeg",
-        "https://p.sharinpix.com/3/183c58a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzc4ODljNmFhLWUyYWQtNDdlMC05MzkwLWU0NWMwYzA3YWYzNS90aHVtYm5haWxzL2Z1bGwtZDA0OWEzNjk2MjkuanBn/img_9254.jpeg",
-        "https://p.sharinpix.com/3/e88f7a3/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzBhYWE5Mzc2LTJjMzMtNGRjOS04ZTJiLWI0ODk1YzdlZTkxMy90aHVtYm5haWxzL2Z1bGwtZTAwZjViOTgzMzUuanBn/img_9257.jpeg",
-        "https://p.sharinpix.com/3/4c4ebfc/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2NhODY0ZTg2LWY5ZmEtNGFiOS1iMDA0LWI5MjhiYzFhOGZhNy90aHVtYm5haWxzL2Z1bGwtMmMyZjczNTE2NjIuanBn/img_9256.jpeg",
-        "https://p.sharinpix.com/3/fc99686/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2U4MjczM2M4LWJhOWYtNDYxZS1iZmM3LWQ1NzU3NjZlN2M5Ny90aHVtYm5haWxzL2Z1bGwtOWY3MmNiOThjYWYuanBn/img_9258.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 45.0,
-      "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
       "id": "a6IPx0000000vSvMAI",
       "city": "Uithuizen",
       "title": "Woonruimte in Uithuizen 87 m²",
@@ -580,6 +556,33 @@
       "distance_km": 44.2,
       "interesting": false,
       "first_seen": "2026-12-11T01:25:42Z"
+    },
+    {
+      "id": "a6IPx00000016jJMAQ",
+      "city": "Tiel",
+      "title": "Woonruimte in Tiel! 71 m²",
+      "size_m2": "71",
+      "image_url": "https://p.sharinpix.com/3/c02314a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzk5NTQwODQwLTRhNjQtNDJjZS1iZWZlLWM0ZjBkNTMyNmY2My90aHVtYm5haWxzL2Z1bGwtOWU0NWI1ZTZlNTcuanBn/img_4585.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx00000016jJMAQ",
+      "lat": 51.88293299999999,
+      "lng": 5.4234981,
+      "price_text": "€537,52",
+      "description": "In Tiel hebben wij per 17-12 een mooie zelfstandige woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 80m² beschikt over 2 slaapkamers, keuken, badkamer en een balkon/tuin. Het centrum van Tiel ligt op 5 minuutjes fietsafstand, hier vind je gezellige horeca gelegenheden en winkels. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met de regio. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €537,52 exclusief €50,27 servicekosten en nutsvoorzieningen. Voor meer informatie kun je contact opnemen met ons kantoor in Utrecht via utrecht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/c02314a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzk5NTQwODQwLTRhNjQtNDJjZS1iZWZlLWM0ZjBkNTMyNmY2My90aHVtYm5haWxzL2Z1bGwtOWU0NWI1ZTZlNTcuanBn/img_4585.jpeg",
+        "https://p.sharinpix.com/3/91026f6/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzA2MTE3MGQ0LWI4YTgtNDhkNi1hZTc0LTdhMWEyNGFkMWJjYy90aHVtYm5haWxzL2Z1bGwtM2U0MDg0ODEzMTUuanBn/img_4612.jpeg",
+        "https://p.sharinpix.com/3/a0e7a23/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IzZjRhNWU4LWM1YjktNDg3YS1hMWI5LTliNzg3NjUxYThiOS90aHVtYm5haWxzL2Z1bGwtNmQxNzZkN2IzYTAuanBn/img_4609.jpeg",
+        "https://p.sharinpix.com/3/5179c00/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzE3Yjk2YzM0LTViOWQtNGE2My04NmI2LWM4YjU2MzhlZDk1ZC90aHVtYm5haWxzL2Z1bGwtYzEzMmUyNDQwZDguanBn/img_4610.jpeg",
+        "https://p.sharinpix.com/3/417d064/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzRkOThjODU2LTgwYjQtNDU1NC1hZTkxLTY4OGIxNzkxZjJiNi90aHVtYm5haWxzL2Z1bGwtZTU4YjI2YjA0NTYuanBn/img_4593.jpeg",
+        "https://p.sharinpix.com/3/3c6ea5d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzVlYjQ1YmIyLTgxOTMtNDBjYS04ZjRmLWRmOGQ2NzU4YzQ4MC90aHVtYm5haWxzL2Z1bGwtYTE4NDA5ZjI5ODcuanBn/img_4589.jpeg",
+        "https://p.sharinpix.com/3/3e3fa2c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2NkYzIzNGMxLWQyZDctNDYzNS1hZTViLWNiZGRkMjU1MDJmOC90aHVtYm5haWxzL2Z1bGwtZjU3NDY1NDVjNzguanBn/img_4586.jpeg",
+        "https://p.sharinpix.com/3/cf68413/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Q1MmVlNGMyLWZiYjYtNDQyZi05NjhiLTg2OTY5NmVkMThmMi90aHVtYm5haWxzL2Z1bGwtZmU5MTJhNTNlOTcuanBn/img_4584.jpeg",
+        "https://p.sharinpix.com/3/97f46ad/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzlhY2IzMjEwLTBmOGMtNGZmMC1iNWNjLTZjMDIwZjJlMzdiZC90aHVtYm5haWxzL2Z1bGwtOGIxNTA0YmIyNmEuanBn/img_4622.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 31.0,
+      "interesting": false,
+      "first_seen": "2026-12-16T18:17:59Z"
     },
     {
       "id": "a6IPx00000016rNMAQ",
@@ -693,26 +696,6 @@
       "first_seen": "2026-12-04T07:08:22Z"
     },
     {
-      "id": "a6IPx0000001IanMAE",
-      "city": "Rotterdam",
-      "title": "Woonruimte in Rotterdam-Zuid 56 m²",
-      "size_m2": "56",
-      "image_url": "https://p.sharinpix.com/3/62d560b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcwYWRjNmUzLWRlMTItNGQzYS1iMWZjLWM3MGY1YTczMGM0OS90aHVtYm5haWxzL2Z1bGwtZTAxYTIzZGZhMTkuanBn/01a24ffa-d164-736b-b1b9-2dbb24e9f8e3.jpg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001IanMAE",
-      "lat": 51.8770508,
-      "lng": 4.4653507,
-      "price_text": "€479,14",
-      "description": "In Rotterdam-Zuid hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 56m2 beschikt over 2 slaapkamers, aparte keuken, prima badkamer, apart toilet en een leuk balkon. Door de gehele woning ligt een vloer. De woning ligt op loop en fietsafstand van de supermarkt en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €479,14 exclusief G/W/L en €31,30 aan servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Rotterdam via rotterdam@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/62d560b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcwYWRjNmUzLWRlMTItNGQzYS1iMWZjLWM3MGY1YTczMGM0OS90aHVtYm5haWxzL2Z1bGwtZTAxYTIzZGZhMTkuanBn/01a24ffa-d164-736b-b1b9-2dbb24e9f8e3.jpg",
-        "https://p.sharinpix.com/3/31c9ad1/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzYwZDZlZDhiLWM3NGYtNGM5My04M2M0LTkyYTE5ZDQ1ZmQzYi90aHVtYm5haWxzL2Z1bGwtNzY2ZTY4ODYyMmIuanBn/01a24ffa-d162-717f-b5aa-8173d5305266.jpg"
-      ],
-      "ref_city": "Rotterdam",
-      "distance_km": 5.3,
-      "interesting": true,
-      "first_seen": "2026-12-14T21:41:18Z"
-    },
-    {
       "id": "a6IPx0000001J2DMAU",
       "city": "Zwijndrecht",
       "title": "Woonruimte in Zwijndrecht 60 m²",
@@ -730,56 +713,6 @@
       "distance_km": 15.7,
       "interesting": true,
       "first_seen": "2026-12-11T01:25:42Z"
-    },
-    {
-      "id": "a6IPx0000001MUjMAM",
-      "city": "Hardenberg",
-      "title": "Woonruimte in Hardenberg 76 m²",
-      "size_m2": "76",
-      "image_url": "https://p.sharinpix.com/3/bec2ec4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcyYmViYWFmLWMyMWQtNGZiMS04YWRlLWMwMTU2ZDcwMjJiNC90aHVtYm5haWxzL2Z1bGwtZjkzNTFlOTA1NDIuanBn/img_4203.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001MUjMAM",
-      "lat": 52.5728275,
-      "lng": 6.606475499999999,
-      "price_text": "€400,",
-      "description": "In Hardenberg hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 76m2 beschikt over 2 slaapkamers, aparte keuken, badkamer, apart toilet, balkon en een berging. De woning ligt op enkele minuten fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer.  De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding. In de buurt is er voldoende gratis parkeergelegenheid. De maandelijkse huur bedraagt €400,- excl. G/W/L en €139,- servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via Zwolle@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/bec2ec4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcyYmViYWFmLWMyMWQtNGZiMS04YWRlLWMwMTU2ZDcwMjJiNC90aHVtYm5haWxzL2Z1bGwtZjkzNTFlOTA1NDIuanBn/img_4203.jpeg",
-        "https://p.sharinpix.com/3/dbc6203/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M3MTQ2MzVmLTU3YmItNGQwMC1hZGIwLWVlZmRiMmY2NTcxZi90aHVtYm5haWxzL2Z1bGwtNmM1MmFhOTBkYjAuanBn/img_4195.jpeg",
-        "https://p.sharinpix.com/3/328ebcc/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFjZWUwZDA4LWRkYzctNGQ5Mi04MzZiLWY1NWUwMmIyMTFiOC90aHVtYm5haWxzL2Z1bGwtMmM2NzIzMGY3NjQuanBn/img_4194.jpeg",
-        "https://p.sharinpix.com/3/923a771/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdiN2E4YzMxLWY1ZTMtNGI2Mi05YmIyLTBmODJlNjM3MDEzMi90aHVtYm5haWxzL2Z1bGwtZTUxNjUwNDBjMTUuanBn/img_4207.jpeg",
-        "https://p.sharinpix.com/3/87218bd/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YwY2M4ZWM1LWMyYzEtNGMxOC04Y2EzLTdiMGNhNmY0OTlhNS90aHVtYm5haWxzL2Z1bGwtMThmMDI1YzZmZGMuanBn/img_4205.jpeg",
-        "https://p.sharinpix.com/3/06f0256/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMxODA0Y2IxLTk3NTYtNDhjZC05NmQ3LTQ4ZTc2MWE5MGY0Yi90aHVtYm5haWxzL2Z1bGwtNzE2NGIwNzQ5MmIuanBn/img_4204.jpeg",
-        "https://p.sharinpix.com/3/5d2a9db/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQxOTY0NDM2LTMyNWItNDQ0ZS04ZDk4LWY2ODJhOTA0OTU4OC90aHVtYm5haWxzL2Z1bGwtMjAzM2ExY2I5NDQuanBn/img_4200.jpeg",
-        "https://p.sharinpix.com/3/0b0af5e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2FmZGY2ZThiLTBiODQtNGQ4ZS1hOTY5LWM1MTNhYmRlMzI3Mi90aHVtYm5haWxzL2Z1bGwtZjYxMTE0NjhiOTMuanBn/img_4208.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 114.3,
-      "interesting": false,
-      "first_seen": "2026-11-19T16:50:23Z"
-    },
-    {
-      "id": "a6IPx0000001PHJMA2",
-      "city": "Roermond",
-      "title": "Woonruimte in Roermond",
-      "size_m2": "",
-      "image_url": "https://p.sharinpix.com/3/31bd277/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNjY2FkY2I2LWExNjMtNGU5Zi1iZjIxLTM4NjdlMjBjZDZiZC90aHVtYm5haWxzL2Z1bGwtYzkyYzQzMjhmZmQuanBn/01a23603-2d66-701b-9a39-856fb1d7b80a.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001PHJMA2",
-      "lat": 51.1941802,
-      "lng": 6.005419,
-      "price_text": "€544.43,",
-      "description": "In Roermond hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. Deze woning van ca. 110 m2 beschikt over meerdere slaapkamers, keuken, badkamer, apart toilet en een tuin. De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €544.43,- exclusief G/W/L en €1,55 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Maastricht via maastricht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/31bd277/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNjY2FkY2I2LWExNjMtNGU5Zi1iZjIxLTM4NjdlMjBjZDZiZC90aHVtYm5haWxzL2Z1bGwtYzkyYzQzMjhmZmQuanBn/01a23603-2d66-701b-9a39-856fb1d7b80a.jpeg",
-        "https://p.sharinpix.com/3/9266331/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IzMjU5OWEwLWEyNjMtNDE3Ni1iYjk3LWQwYzFiNDQ2Mzg1NS90aHVtYm5haWxzL2Z1bGwtNTk1MzMwODI5NDUuanBn/01a2360b-2298-76a7-97da-d21f5964c49a.jpeg",
-        "https://p.sharinpix.com/3/2e78660/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzk5YmUzMDdhLTI4NmYtNGE0Ny1hNjUzLWFhMzliZTY1ZDgxMS90aHVtYm5haWxzL2Z1bGwtMzU5Njg0YTI3NGMuanBn/01a2360b-6b26-70de-877d-7bc8ae29d4c5.jpeg",
-        "https://p.sharinpix.com/3/77cb202/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQwYjI0ZmZiLWNiZGQtNGUxNi1iNjRlLWZmZmI4MjQzOGZkMS90aHVtYm5haWxzL2Z1bGwtNWVjZjk2ZDY1ZTMuanBn/01a2360b-84c2-743c-8530-e434f599983d.jpeg",
-        "https://p.sharinpix.com/3/c8a2eae/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E0ZDQ0MDAxLTZkYmYtNGE5ZC1hMzEyLTdmNTdhZDU3MzVjYS90aHVtYm5haWxzL2Z1bGwtODQ5NTA0NTNhOWQuanBn/01a23602-f1ff-7274-b410-3a5928e803be.jpeg",
-        "https://p.sharinpix.com/3/fad4b01/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2EzY2E4ZDJmLTgzZmMtNDMxOC1hNzEwLWQ1ZTkzZTk0OWUxMS90aHVtYm5haWxzL2Z1bGwtODYwZTgyN2FjMjcuanBn/f14426bd-e6d9-4e1d-bc7f-fd1298b25cfc.jpg"
-      ],
-      "ref_city": "Breda",
-      "distance_km": 95.6,
-      "interesting": false,
-      "first_seen": "2026-12-04T07:08:22Z"
     },
     {
       "id": "a6IPx0000001RB3MAM",
@@ -874,111 +807,23 @@
       "first_seen": "2026-12-15T15:45:08Z"
     },
     {
-      "id": "a6IPx0000001YR3MAM",
-      "city": "Maastricht",
-      "title": "Woonruimte in Maastricht 78 m²",
-      "size_m2": "78",
-      "image_url": "https://p.sharinpix.com/3/ff56ac2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzAwZWY4ZGVhLWE0MTYtNDkzMS05ZjhiLWM0NzkwMjk4ZGViZS90aHVtYm5haWxzL2Z1bGwtNTRkMmZmMjhjMzQuanBn/01a2747a-d4e5-714b-9714-d7c06f931123.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001YR3MAM",
-      "lat": 50.8458561,
-      "lng": 5.7276748,
-      "price_text": "€ 550,",
-      "description": "In Maastricht, in de gezellige wijk Scharn, hebben wij een leuke woonruimte beschikbaar op basis van tijdelijke verhuur. Deze woning van ca. 78 m² beschikt over twee slaapkamers, een ruime woonkamer, een nette keuken, een aparte badkamer en een separaat toilet. Daarnaast is er een ruime kelder aanwezig en kun je gebruikmaken van de gedeelde achtertuin. De wijk Scharn is een fijne woonomgeving met diverse voorzieningen in de buurt. Winkels, supermarkten en openbaar vervoer zijn goed bereikbaar. De maandelijkse huur bedraagt € 550,- exclusief gas, water en elektra, met daarnaast € 9,93 aan servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Maastricht via Maastricht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
+      "id": "a6IPx0000001auHMAQ",
+      "city": "Rotterdam",
+      "title": "Woonruimte in Rotterdam-Zuid 56 m²",
+      "size_m2": "56",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001auHMAQ",
+      "lat": 51.8746537,
+      "lng": 4.4685611,
+      "price_text": "€479,14",
+      "description": "In Rotterdam-Zuid hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 56m2 beschikt over 2 slaapkamers, aparte keuken, prima badkamer, apart toilet en een leuk balkon. De woning ligt op loop en fietsafstand van de supermarkt en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €479,14 exclusief G/W/L en €31,30 aan servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Rotterdam via rotterdam@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
       "images": [
-        "https://p.sharinpix.com/3/ff56ac2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzAwZWY4ZGVhLWE0MTYtNDkzMS05ZjhiLWM0NzkwMjk4ZGViZS90aHVtYm5haWxzL2Z1bGwtNTRkMmZmMjhjMzQuanBn/01a2747a-d4e5-714b-9714-d7c06f931123.jpeg",
-        "https://p.sharinpix.com/3/2496211/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2JhZjQzOWY0LTQyMTgtNGRmMC04N2U5LTQ4YjRhNTdiM2U1Zi90aHVtYm5haWxzL2Z1bGwtZDY0MjQ1NmYwODUuanBn/01a2747a-0725-730d-9005-67951430a8d3.jpeg",
-        "https://p.sharinpix.com/3/266655f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzIzNzlhOTIzLTM1YjMtNGVhNi04ZmI3LTA1ZDFkOTQwNTM0YS90aHVtYm5haWxzL2Z1bGwtMDg5NzhjMjBhM2UuanBn/01a27476-ca73-77a9-8b96-885221bcc9a5.jpeg",
-        "https://p.sharinpix.com/3/6ce0e54/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UyYWFmYjAxLWJiM2MtNDRlNi04MTBlLTY3MGI5YWQ1MmUwMy90aHVtYm5haWxzL2Z1bGwtZWNmMzBlOTIzYzUuanBn/01a27477-bdd7-758f-96bb-a519bb4747e4.jpeg",
-        "https://p.sharinpix.com/3/96e8a0a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzlkMDQwZjk0LWFkODQtNGRjYy05MGZjLTBlYjVlMjkxOGZhZi90aHVtYm5haWxzL2Z1bGwtOGQxN2Y0ZmRmNGMuanBn/58b85ffb-3772-42e0-907f-abb0a191baff.jpg"
-      ],
-      "ref_city": "Breda",
-      "distance_km": 104.8,
-      "interesting": false,
-      "first_seen": "2026-12-14T21:41:18Z"
-    },
-    {
-      "id": "a6IPx0000001YpFMAU",
-      "city": "Barendrecht",
-      "title": "Woonruimte in Barendrecht 60 m²",
-      "size_m2": "60",
-      "image_url": "https://p.sharinpix.com/3/cb983a5/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNjM2I5MzU1LTRhMGItNDJhNy05NGZkLTc2Njc1ZmQ4NTM2Ny90aHVtYm5haWxzL2Z1bGwtOWVjNjVjNzZmNGQuanBn/01a2749a-94e0-74d8-a159-2ae1468a5cd1.heic",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001YpFMAU",
-      "lat": 51.8560994,
-      "lng": 4.5471975,
-      "price_text": "€477,34",
-      "description": "In Barendrecht hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 60m2 beschikt over 2 slaapkamers, prima keuken, nette badkamer, apart toilet en een leuk balkon. De woning ligt op loop/fietsafstand van de supermarkt en station Barendrecht. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met Ridderkerk en Rotterdam. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €477,34 exclusief G/W/L en €137,11 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Rotterdam via rotterdam@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/cb983a5/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNjM2I5MzU1LTRhMGItNDJhNy05NGZkLTc2Njc1ZmQ4NTM2Ny90aHVtYm5haWxzL2Z1bGwtOWVjNjVjNzZmNGQuanBn/01a2749a-94e0-74d8-a159-2ae1468a5cd1.heic",
-        "https://p.sharinpix.com/3/efd4be4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFkYWQ4NTcwLTMwOWUtNGM3NC05ZWM4LTc3ZWMzMTFjNTA5Mi90aHVtYm5haWxzL2Z1bGwtYTBhMzdhM2RlMjYuanBn/01a2749a-94df-76cb-b669-b182eba1f66d.heic",
-        "https://p.sharinpix.com/3/dcfcfe3/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YxYzYwYzNiLWRjN2YtNGM1ZC1iYzNmLWMyZmE3OWZjMzk5NS90aHVtYm5haWxzL2Z1bGwtNTU5YjBmYWMzN2YuanBn/01a2749a-94e9-7698-8c63-d45aa4848a65.heic",
-        "https://p.sharinpix.com/3/430ae4e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhiNTgxN2YxLTM4Y2UtNDBiOC05ZjdjLTZhOWE2MmFkNGRiYi90aHVtYm5haWxzL2Z1bGwtYmVlZDE3OWRkOWIuanBn/01a2749a-94e1-7288-9de3-20baf8a35b17.heic"
+        "/servlet/servlet.FileDownload?file=null"
       ],
       "ref_city": "Rotterdam",
-      "distance_km": 9.0,
+      "distance_km": 5.6,
       "interesting": true,
-      "first_seen": "2026-12-14T21:41:18Z"
-    },
-    {
-      "id": "a6IPx0000001YqrMAE",
-      "city": "Barendrecht",
-      "title": "Woonruimte in Barendrecht 60 m²",
-      "size_m2": "60",
-      "image_url": "https://p.sharinpix.com/3/7ed0e81/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgwOTk1ZDQ3LWMwMTUtNDM0Ni04OTg3LWY1NjM2YjdjMWYxYi90aHVtYm5haWxzL2Z1bGwtMGIzMWVhZDU5MDQuanBn/01a27487-01b8-76fa-8faf-ae507cf383cb.heic",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001YqrMAE",
-      "lat": 51.8559493,
-      "lng": 4.547577700000001,
-      "price_text": "€559,76",
-      "description": "In Barendrecht hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 60m2 beschikt over 2 slaapkamers, prima keuken, nette badkamer, apart toilet en een leuk balkon. De woning ligt op loop/fietsafstand van de supermarkt en station Barendrecht. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met Ridderkerk en Rotterdam. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €559,76 exclusief G/W/L en €136,77 aan servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Rotterdam via Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/7ed0e81/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgwOTk1ZDQ3LWMwMTUtNDM0Ni04OTg3LWY1NjM2YjdjMWYxYi90aHVtYm5haWxzL2Z1bGwtMGIzMWVhZDU5MDQuanBn/01a27487-01b8-76fa-8faf-ae507cf383cb.heic",
-        "https://p.sharinpix.com/3/7e9a40e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZiMTMyOWE2LWE5MGMtNGFhMC1hNzQ0LTBjODY4YjkwZmYyZC90aHVtYm5haWxzL2Z1bGwtOGM3MGZjODc1NjAuanBn/01a27487-01ad-70cb-94a8-12dd20b31d51.heic",
-        "https://p.sharinpix.com/3/6d75bcd/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzJmNDBlNDNjLTUzZjktNDVmZi05MTI2LTMwOTY4ZDA5MzQ0Zi90aHVtYm5haWxzL2Z1bGwtYTM3NzcxMTY0OGYuanBn/01a27487-01ac-721f-8ee5-584098dfa6c4.heic",
-        "https://p.sharinpix.com/3/805edf4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzI3YzkzNmM3LTNjZTYtNGY0NS04NDFmLTU0OWRkNjljM2MwMi90aHVtYm5haWxzL2Z1bGwtN2ZiY2FkNzY3NjIuanBn/01a27487-01b1-74ad-97d9-4504ef7f1abf.heic"
-      ],
-      "ref_city": "Rotterdam",
-      "distance_km": 9.0,
-      "interesting": true,
-      "first_seen": "2026-12-14T21:41:18Z"
-    },
-    {
-      "id": "a6ISi00000021CvMAI",
-      "city": "Den Haag",
-      "title": "Woning in Den Haag 50 m²",
-      "size_m2": "50",
-      "image_url": "https://p.sharinpix.com/3/da697aa/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2RmNGMxNjExLWIwYTctNDdkMi1iZGU4LTE5OTFiOWVmYWFhMS90aHVtYm5haWxzL2Z1bGwtYTk0NzMxZGY3YTAuanBn/ec6492bb-6d28-47eb-bce2-8597195b967b.jpg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi00000021CvMAI",
-      "lat": 52.0403751,
-      "lng": 4.2505168,
-      "price_text": "€498,20",
-      "description": "In Den Haag hebben wij een mooie woonruimte beschikbaar op basis van tijdelijke verhuur. Deze 3-kamerwoning van ca. 50 m² beschikt o.a. over een ruime woonkamer, twee slaapkamers, een balkon aan de achterzijde en een berging. Als kers op de taart ligt er al een nette vloer in! De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De uitvalswegen naar omliggende steden zijn binnen enkele autominuten te bereiken. De maandelijkse huur bedraagt €498,20 exclusief nutsvoorzieningen en servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.n l Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/da697aa/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2RmNGMxNjExLWIwYTctNDdkMi1iZGU4LTE5OTFiOWVmYWFhMS90aHVtYm5haWxzL2Z1bGwtYTk0NzMxZGY3YTAuanBn/ec6492bb-6d28-47eb-bce2-8597195b967b.jpg",
-        "https://p.sharinpix.com/3/6817176/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E5NWRhMGE4LTE5MjMtNDFkNi1hM2E0LTViYjNmZTU5NWMyNC90aHVtYm5haWxzL2Z1bGwtMjc1NjIxMDE3NjUuanBn/14123d8f-e677-41b3-8906-ec2997dbc80c.jpg",
-        "https://p.sharinpix.com/3/6b075c7/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzEwZjc5NGZmLWYyOWYtNDdiYS1iMTQzLTNkODUwZDAwNDVjNS90aHVtYm5haWxzL2Z1bGwtYjkxMjk3OWQwZjguanBn/7ab1f009-a5ee-4a56-a2ac-68c23d90ca56.jpg",
-        "https://p.sharinpix.com/3/0e55784/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2MyMzQ5MGY0LTk2MDgtNGM4Ny1iZWY0LTExYjZlZGNjMGRlOC90aHVtYm5haWxzL2Z1bGwtMDNhMDBjMjUyMjguanBn/04a92235-d3b8-48ce-972a-285f26630c83.jpg",
-        "https://p.sharinpix.com/3/029042e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzU4ZTI1OWQ1LTA0MGUtNGZkYi05OGQxLTQzMWM4ZjQ0Mjg5Yi90aHVtYm5haWxzL2Z1bGwtZWRlNGUzMzExMzEuanBn/2bd0a4c9-47a2-4529-963c-e630e5a5fce4.jpg",
-        "https://p.sharinpix.com/3/e4653a8/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2ZmY2Q0NzA5LWU5YjQtNDgwMy1iOTcyLTc5NzM2ZjJmMmJlNS90aHVtYm5haWxzL2Z1bGwtMTkwYTBkOWMzODUuanBn/56bedc71-1038-46d9-9e06-9c35cbe274cc.jpg",
-        "https://p.sharinpix.com/3/9fb89ac/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzA1YmVkMjQxLTM2NTctNGI1YS04MjAzLWFjNzA0NjE3ZWJlZi90aHVtYm5haWxzL2Z1bGwtN2M0YzY0ZmFmY2MuanBn/b0f801d9-9326-47ee-80b7-0543586d8b18.jpg",
-        "https://p.sharinpix.com/3/248ac94/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzVkM2E5ZjFmLTdlZTMtNDg2MS1iZWJhLWFiYjNmYTdlZDFmYS90aHVtYm5haWxzL2Z1bGwtZTIyNjE4NDYxNmYuanBn/1d45fcbe-d86d-4287-8ff2-b4b66855c222.jpg",
-        "https://p.sharinpix.com/3/889816a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzg4ODNlNjU5LWQ4MzEtNGU5Yi1iM2M4LWRmM2QyNmNiZmJlNS90aHVtYm5haWxzL2Z1bGwtMDYyMzJhOGQ2NTMuanBn/b17815e0-0998-4c4b-99c8-ad93aae08554.jpg",
-        "https://p.sharinpix.com/3/d8d6bb6/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UyZDRiMDVkLWYxZjUtNGU4MC1hNDZlLWY5Njc4MjI3ZGM0Ni90aHVtYm5haWxzL2Z1bGwtMjZjYWFlN2VkNjQuanBn/809bdec3-b610-4088-a8c5-e49308d92885.jpg",
-        "https://p.sharinpix.com/3/d69ab9f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Y3YmI0ZDZiLTYwZDItNDVjYy05MmM5LWNkZWZlYTRjZDUwNy90aHVtYm5haWxzL2Z1bGwtYmZiMzZjMWU2MGEuanBn/3a0b132b-0d1b-4f77-a65d-3f1208b9de14.jpg",
-        "https://p.sharinpix.com/3/739bde5/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzAxOTM4MTgzLWQwMDUtNDBhMy04ZjM2LWUxM2RmY2EwOTYyZC90aHVtYm5haWxzL2Z1bGwtNTM0OTQyMzEyMjcuanBn/9fedf1fd-196d-4b8f-bf76-179940a575c5.jpg",
-        "https://p.sharinpix.com/3/59e5349/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2NjOTQ3OGQxLTA0NWEtNDFjNC1iOGRiLTc5ZjkyYTQ5YTdhNS90aHVtYm5haWxzL2Z1bGwtNGIwMWZkMmMxZTYuanBn/7bb079e0-f50c-4de6-9662-a56c39828b62.jpg",
-        "https://p.sharinpix.com/3/1eefba9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Q1MjFlMmU1LTBmNTAtNGM0Zi05YWI0LWU0ODIzYjE0ZDlhYi90aHVtYm5haWxzL2Z1bGwtNDEwOTI1MzRlYjYuanBn/cfad2572-2a10-4841-8094-cf5b0310121a.jpg",
-        "https://p.sharinpix.com/3/8ecc07c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ5MDc0MTMwLWMwNTYtNDEzMS05MWJmLTE5MmFmMWUxZGIzMi90aHVtYm5haWxzL2Z1bGwtMjBmNjI2NzlmYzguanBn/b16fe3fe-3a8c-4e6e-82ba-a637ed2ba02c.jpg",
-        "https://p.sharinpix.com/3/10d6169/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ2Yjk0NzU1LTZkYzItNGI0MS04YTM0LWVhMjM5NTZkYzlhOS90aHVtYm5haWxzL2Z1bGwtNDg5MjRlYjI0NjQuanBn/3bbedc29-e2c2-416c-9793-edd60e401634.jpg",
-        "https://p.sharinpix.com/3/a2cf75c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2U2NjgzOGQ2LWEwM2MtNGI2Yi1hM2FmLWY1ODFjYTk4MDJjZi90aHVtYm5haWxzL2Z1bGwtNjVhMGZiZTU0YjUuanBn/924f3211-af1c-4ac0-8c67-d6be8834f5ae.jpg",
-        "https://p.sharinpix.com/3/27b85c0/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNhYmU5NGNiLTE3NTQtNGUzYy1hNTNlLWUyYjYzYThlZjcwYy90aHVtYm5haWxzL2Z1bGwtYzM2NGRkOThjMzYuanBn/de7f3d2d-7258-48ca-96e0-5eb0eb6236ef.jpg",
-        "https://p.sharinpix.com/3/6308459/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcxYTNmZDY4LWY4YmMtNGMwZi04ZTYyLTVmYzc5M2Q0YmMxOS90aHVtYm5haWxzL2Z1bGwtZWI1YjcyODBiYzYuanBn/ba226458-8dad-44fb-9fa0-ea284ea00a9e.jpg",
-        "https://p.sharinpix.com/3/7bbc12d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M4N2E3ODg5LTVjYzctNGQ5Ny04OWQ5LWNjM2NjNTdiYjFlOC90aHVtYm5haWxzL2Z1bGwtOTBkZGI3OGZiYWMuanBn/bec3094a-9a81-4d77-801a-9b212dc1a142.jpg",
-        "https://p.sharinpix.com/3/4e121f9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzRjZDdhZjBkLTY0YmMtNDhlNS1hYjc3LTRjYjk1ZjVkZjhhOC90aHVtYm5haWxzL2Z1bGwtMWRhOGY3OWU2Y2IuanBn/e6923586-6443-48ac-add7-00532bf35880.jpg",
-        "https://p.sharinpix.com/3/aafe704/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzE2OTYyZGMyLWYxZTAtNDA3NS05YzNiLThiNzgxYjdkMjA0NS90aHVtYm5haWxzL2Z1bGwtZWI3NGM1OTYxMDcuanBn/4d5a1b4e-bd3c-472c-b25b-5aa6c06ac64f.jpg"
-      ],
-      "ref_city": "Rotterdam",
-      "distance_km": 20.2,
-      "interesting": true,
-      "first_seen": "2026-12-15T15:45:08Z"
+      "first_seen": "2026-12-16T18:17:59Z"
     },
     {
       "id": "a6ISi0000002C57MAE",
