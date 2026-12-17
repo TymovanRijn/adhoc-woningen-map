@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:28:10Z",
+  "generated_at": "2026-12-17T18:35:53Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -280,6 +280,30 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
+      "id": "a6IPx0000000gwvMAA",
+      "city": "Nijmegen",
+      "title": "Woonruimte in Nijmegen 85 m²",
+      "size_m2": "85",
+      "image_url": "https://p.sharinpix.com/3/22ab74c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YxZjlmYWM0LTlkOTYtNDgxYy05NzIyLTBiNjFiMzE0YzMwZS90aHVtYm5haWxzL2Z1bGwtYWNjNDAyMTVhZTMuanBn/img_0528.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000gwvMAA",
+      "lat": 51.8284417,
+      "lng": 5.8111128,
+      "price_text": "€580",
+      "description": "In Nijmegen hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. 4kamer woning van ca. 85 m2 beschikt over 2 slaapkamers, keuken, badkamer, apart toilet, en balkon. De woningen liggen op ca. 10 minuten lopen van het centrum van Nijmegen met diverse winkels, supermarkten en openbaar vervoer. In de buurt is er voldoende gratis parkeergelegenheid. De maandelijkse huur bedraagt €580 exclusief G/W/L en €76,99 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Arnhem via arnhem@adhocbeheer.n l. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/22ab74c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YxZjlmYWM0LTlkOTYtNDgxYy05NzIyLTBiNjFiMzE0YzMwZS90aHVtYm5haWxzL2Z1bGwtYWNjNDAyMTVhZTMuanBn/img_0528.jpeg",
+        "https://p.sharinpix.com/3/1d22622/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Q1NGZiYWRjLTgxNTMtNDgyYi05M2ViLTU1MzdjNjhlOWU2Ny90aHVtYm5haWxzL2Z1bGwtMTZkMWJlZjhhNTcuanBn/img_0533.jpeg",
+        "https://p.sharinpix.com/3/ff3b4fa/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgxY2ViMmVlLTQwMmUtNDg2Ni04ZDk4LTNmYTQ4ZmYxNDU0Zi90aHVtYm5haWxzL2Z1bGwtZmFlOGVkMzVlODAuanBn/img_0532.jpeg",
+        "https://p.sharinpix.com/3/c8be5e3/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzA3NWY3YWQyLWMzYzAtNGI5NC1iMDBkLWVmNjNhZWE0ZmYxNy90aHVtYm5haWxzL2Z1bGwtNTAxZDIzMzM0YTMuanBn/img_0538.jpeg",
+        "https://p.sharinpix.com/3/9e18faa/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY5ZjlmYmFjLTUyYTAtNDg0Ni04YWFmLWM5MjI1NzYzZTgxYi90aHVtYm5haWxzL2Z1bGwtNTlhNDE3NGZlMTQuanBn/img_0529.jpeg",
+        "https://p.sharinpix.com/3/81a3fa6/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzRkMWRhOTQ3LTVlNzYtNGFjOC04ZTEzLWE5MDUyNmZjZTBhMS90aHVtYm5haWxzL2Z1bGwtMTA3NDNiY2ZkZGUuanBn/img_0527.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 55.5,
+      "interesting": false,
+      "first_seen": "2026-12-17T18:35:53Z"
+    },
+    {
       "id": "a6IPx0000000jRlMAI",
       "city": "Assen",
       "title": "Woonruimte in Assen 100 m²",
@@ -446,30 +470,28 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
-      "id": "a6IPx0000000paPMAQ",
-      "city": "Almelo",
-      "title": "Woonruimte in Almelo 68 m²",
-      "size_m2": "68",
-      "image_url": "https://p.sharinpix.com/3/06f9894/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2NiZWFjMzAwLWUyOTAtNGE4MS1hYjg2LWFkMDc2NjYyM2M5MC90aHVtYm5haWxzL2Z1bGwtMDEyZjJlOGRiZWYuanBn/img_5934.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000paPMAQ",
-      "lat": 52.3701926,
-      "lng": 6.690286,
-      "price_text": "€ 476,91",
-      "description": "In Almelo hebben wij een eengezinswoning beschikbaar voor tijdelijke verhuur. De woning van ca. 70 m² beschikt over een ruime woonkamer, een keuken, meerdere slaapkamers, een badkamer, een apart toilet en een tuin met schuurtje. Winkels, supermarkten, horeca en het openbaar vervoer liggen allemaal op fietsafstand. Via de snelweg ben je bovendien snel in Hengelo, Enschede en Deventer. De maandelijkse huur bedraagt € 476,91 exclusief gas, water en licht en € 2,00 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via zwolle@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
+      "id": "a6IPx0000000rU9MAI",
+      "city": "Nijmegen",
+      "title": "Woonruimte in Nijmegen 85 m²",
+      "size_m2": "85",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000rU9MAI",
+      "lat": 51.8284417,
+      "lng": 5.8111128,
+      "price_text": "€580",
+      "description": "In Nijmegen hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. 4kamer woning van ca. 85 m2 beschikt over 2 slaapkamers, keuken, badkamer, apart toilet, en balkon. De woningen liggen op ca. 10 minuten lopen van het centrum van Nijmegen met diverse winkels, supermarkten en openbaar vervoer. In de buurt is er voldoende gratis parkeergelegenheid. De maandelijkse huur bedraagt €580 exclusief G/W/L en €76,99 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Arnhem via arnhem@adhocbeheer.n l. Meer woningen bekijken? Klik hier!",
       "images": [
-        "https://p.sharinpix.com/3/06f9894/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2NiZWFjMzAwLWUyOTAtNGE4MS1hYjg2LWFkMDc2NjYyM2M5MC90aHVtYm5haWxzL2Z1bGwtMDEyZjJlOGRiZWYuanBn/img_5934.jpeg",
-        "https://p.sharinpix.com/3/19d5672/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2I4Yjg0ODg5LTg5ZmYtNGU2NS1iNTA3LTZlYTlmNTYzZTE4My90aHVtYm5haWxzL2Z1bGwtZDY1YjczNGNkNDQuanBn/img_5961.jpeg",
-        "https://p.sharinpix.com/3/02145aa/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcwMzgyNjQzLTc3OGEtNDE4ZS05YzRkLTQ1NWNjOWEyMWZhNy90aHVtYm5haWxzL2Z1bGwtYTAxMWU3MmExODkuanBn/img_5933.jpeg",
-        "https://p.sharinpix.com/3/b0dd54c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E2YWUzNWJiLWYxNzItNDNkMy05OWNhLWEyNTMyNjY2ZjM3ZS90aHVtYm5haWxzL2Z1bGwtYTlhMjRlMjZjMWMuanBn/img_5935.jpeg",
-        "https://p.sharinpix.com/3/fcc48ae/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzA3MmEzYzRmLWRhYjEtNGVjNS05MGExLWZjYmU2NWI1ODQ5NC90aHVtYm5haWxzL2Z1bGwtYzc4NTZlNGIzNWEuanBn/img_5932.jpeg",
-        "https://p.sharinpix.com/3/770e89e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhlOWM5M2IwLTE2ZGMtNDI4MS04NTA3LTdlNmQ4MjQ3YzUxZC90aHVtYm5haWxzL2Z1bGwtYTg4ODRlNDUyZmMuanBn/img_5946.jpeg",
-        "https://p.sharinpix.com/3/bc76825/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMyOWFhNWVmLTRiODItNDc5Zi04NTcwLTk3YThkYjliN2Y2Yi90aHVtYm5haWxzL2Z1bGwtYTRmYmMwOWZmMTAuanBn/img_5959.jpeg",
-        "https://p.sharinpix.com/3/79c0a3c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMwNDhiOTM1LTJlYmQtNGRiMS05OGEyLTMzZDY1NmViN2MzYy90aHVtYm5haWxzL2Z1bGwtOWUyYzgwZWM4NDMuanBn/img_5960.jpeg"
+        "https://p.sharinpix.com/3/893d4ba/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UxNDcxZTNlLTc1ZmUtNGE5Ny05YTNmLWM4YjQ4YTdlNTBiMC90aHVtYm5haWxzL2Z1bGwtZTIwYWQ5ZTYxZjcuanBn/img_0565.jpeg",
+        "https://p.sharinpix.com/3/7a944f2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzM4YTU4NTc1LWYyODItNDA3Mi1hNmZkLTQ1OWYxMGM5Mzk3NC90aHVtYm5haWxzL2Z1bGwtYTkxODU5MzlkYjQuanBn/img_0557.jpeg",
+        "https://p.sharinpix.com/3/8d9dd9d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzVlNGEwYjhkLTNiNGEtNGFjZi04Y2Y2LTNjMjI5ZjYwMjc1Mi90aHVtYm5haWxzL2Z1bGwtMTU4NGY3ZWNlODcuanBn/img_0558.jpeg",
+        "https://p.sharinpix.com/3/dc1881f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzRkODIwNjVjLTFlYWMtNDI0ZS05MjkzLTk2MzljZGJkMjg0Yy90aHVtYm5haWxzL2Z1bGwtMmEzOTZkNjcyZDQuanBn/img_0554.jpeg",
+        "https://p.sharinpix.com/3/800a512/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2NkMjJiYjlkLTQzNTYtNDEyMi1hNmNhLWYzZWRlNjA2YjBkMi90aHVtYm5haWxzL2Z1bGwtNzFlMmRlOGQyNWMuanBn/img_0550.jpeg",
+        "https://p.sharinpix.com/3/92ed588/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2I4YWNiYmU4LTZjYzEtNDg0NS1iZDcyLTQ3OWEyMzMyNDNjZS90aHVtYm5haWxzL2Z1bGwtMDRkM2U3NDQyZjkuanBn/img_0549.jpeg"
       ],
       "ref_city": "Utrecht",
-      "distance_km": 111.3,
+      "distance_km": 55.5,
       "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
+      "first_seen": "2026-12-17T18:35:53Z"
     },
     {
       "id": "a6IPx0000000vSvMAI",
@@ -556,33 +578,6 @@
       "distance_km": 44.2,
       "interesting": false,
       "first_seen": "2026-12-11T01:25:42Z"
-    },
-    {
-      "id": "a6IPx00000016jJMAQ",
-      "city": "Tiel",
-      "title": "Woonruimte in Tiel! 71 m²",
-      "size_m2": "71",
-      "image_url": "https://p.sharinpix.com/3/c02314a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzk5NTQwODQwLTRhNjQtNDJjZS1iZWZlLWM0ZjBkNTMyNmY2My90aHVtYm5haWxzL2Z1bGwtOWU0NWI1ZTZlNTcuanBn/img_4585.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx00000016jJMAQ",
-      "lat": 51.88293299999999,
-      "lng": 5.4234981,
-      "price_text": "€537,52",
-      "description": "In Tiel hebben wij per 17-12 een mooie zelfstandige woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 80m² beschikt over 2 slaapkamers, keuken, badkamer en een balkon/tuin. Het centrum van Tiel ligt op 5 minuutjes fietsafstand, hier vind je gezellige horeca gelegenheden en winkels. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met de regio. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €537,52 exclusief €50,27 servicekosten en nutsvoorzieningen. Voor meer informatie kun je contact opnemen met ons kantoor in Utrecht via utrecht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/c02314a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzk5NTQwODQwLTRhNjQtNDJjZS1iZWZlLWM0ZjBkNTMyNmY2My90aHVtYm5haWxzL2Z1bGwtOWU0NWI1ZTZlNTcuanBn/img_4585.jpeg",
-        "https://p.sharinpix.com/3/91026f6/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzA2MTE3MGQ0LWI4YTgtNDhkNi1hZTc0LTdhMWEyNGFkMWJjYy90aHVtYm5haWxzL2Z1bGwtM2U0MDg0ODEzMTUuanBn/img_4612.jpeg",
-        "https://p.sharinpix.com/3/a0e7a23/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IzZjRhNWU4LWM1YjktNDg3YS1hMWI5LTliNzg3NjUxYThiOS90aHVtYm5haWxzL2Z1bGwtNmQxNzZkN2IzYTAuanBn/img_4609.jpeg",
-        "https://p.sharinpix.com/3/5179c00/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzE3Yjk2YzM0LTViOWQtNGE2My04NmI2LWM4YjU2MzhlZDk1ZC90aHVtYm5haWxzL2Z1bGwtYzEzMmUyNDQwZDguanBn/img_4610.jpeg",
-        "https://p.sharinpix.com/3/417d064/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzRkOThjODU2LTgwYjQtNDU1NC1hZTkxLTY4OGIxNzkxZjJiNi90aHVtYm5haWxzL2Z1bGwtZTU4YjI2YjA0NTYuanBn/img_4593.jpeg",
-        "https://p.sharinpix.com/3/3c6ea5d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzVlYjQ1YmIyLTgxOTMtNDBjYS04ZjRmLWRmOGQ2NzU4YzQ4MC90aHVtYm5haWxzL2Z1bGwtYTE4NDA5ZjI5ODcuanBn/img_4589.jpeg",
-        "https://p.sharinpix.com/3/3e3fa2c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2NkYzIzNGMxLWQyZDctNDYzNS1hZTViLWNiZGRkMjU1MDJmOC90aHVtYm5haWxzL2Z1bGwtZjU3NDY1NDVjNzguanBn/img_4586.jpeg",
-        "https://p.sharinpix.com/3/cf68413/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Q1MmVlNGMyLWZiYjYtNDQyZi05NjhiLTg2OTY5NmVkMThmMi90aHVtYm5haWxzL2Z1bGwtZmU5MTJhNTNlOTcuanBn/img_4584.jpeg",
-        "https://p.sharinpix.com/3/97f46ad/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzlhY2IzMjEwLTBmOGMtNGZmMC1iNWNjLTZjMDIwZjJlMzdiZC90aHVtYm5haWxzL2Z1bGwtOGIxNTA0YmIyNmEuanBn/img_4622.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 31.0,
-      "interesting": false,
-      "first_seen": "2026-12-16T18:17:59Z"
     },
     {
       "id": "a6IPx00000016rNMAQ",
@@ -712,25 +707,6 @@
       "first_seen": "2026-12-17T13:28:10Z"
     },
     {
-      "id": "a6IPx0000001QYLMA2",
-      "city": "Breda",
-      "title": "Woonruimte in Breda. 124 m²",
-      "size_m2": "124",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001QYLMA2",
-      "lat": 51.5932639,
-      "lng": 4.810844299999999,
-      "price_text": "€205,",
-      "description": "We hebben een ruime woning beschikbaar in Breda op basis van tijdelijke verhuur. Deze woning begint op basis van antikraak, en wanneer de leegstandsvergunning rond is wordt dit omgezet naar tijdelijke verhuur. Deze woning van 124m2 heeft een ruime woonkamer, aparte keuken en meerdere slaapkamers. Ook is er een ruime tuin aanwezig. De woning ligt op fietsafstand van het centrum van Breda en op loopafstand van verschillende winkels. Ook is er een station in de buurt. De maandvergoeding start op €205,- exclusief en zal bij tijdelijke verhuur overgaan op €611,40 exclusief nutsvoorzieningen. Voor meer informatie kun je contact opnemen met ons kantoor in Den Bosch via denbosch@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
-      "images": [
-        "/servlet/servlet.FileDownload?file=null"
-      ],
-      "ref_city": "Breda",
-      "distance_km": 3.8,
-      "interesting": true,
-      "first_seen": "2026-12-17T13:28:10Z"
-    },
-    {
       "id": "a6IPx0000001RB3MAM",
       "city": "Raalte",
       "title": "Woonruimte in Raalte 131 m²",
@@ -748,6 +724,29 @@
       "distance_km": 85.4,
       "interesting": false,
       "first_seen": "2026-12-11T01:25:42Z"
+    },
+    {
+      "id": "a6IPx0000001RhJMAU",
+      "city": "Schijndel",
+      "title": "Woonruimte in Schijndel.",
+      "size_m2": "",
+      "image_url": "https://p.sharinpix.com/3/26b1c96/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ3MDFhNmM5LTk0OWYtNDk3NS1hYTkxLTNkNTUzNzczNDQyMy90aHVtYm5haWxzL2Z1bGwtYTIwNDdhMjZmNmQuanBn/20261207_092516.jpg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001RhJMAU",
+      "lat": 51.6148964,
+      "lng": 5.4364621,
+      "price_text": "€ 750,",
+      "description": "Ben je op zoek naar een ruime en fijne woning op een goede locatie? Dan is deze woning in Schijndel zeker het bekijken waard! De woning beschikt over maar liefst 250 m² woonoppervlakte en biedt volop ruimte en comfort. Met twee ruime woonkamers, een aparte keuken, meerdere slaapkamers en een badkamer voorzien van zowel een ligbad als een douche, is er voldoende leefruimte om prettig te wonen. Ook buiten is het heerlijk vertoeven. De woning beschikt over een fijne tuin met een praktisch schuurtje, ideaal voor extra opslag of het stallen van spullen. Locatie en bereikbaarheid De woning is gelegen in Schijndel, met diverse voorzieningen in de directe omgeving. Denk hierbij aan winkels, supermarkten en andere dagelijkse voorzieningen. Daarnaast heeft Schijndel een goede busverbinding met zowel Den Bosch als Veghel, waardoor ook omliggende plaatsen goed bereikbaar zijn. Huurvoorwaarden en kosten Huurprijs: € 750,- per maand Servicekosten: € 200,- per maand Totale maandelijkse kosten: € 950,- Let op: Voor deze woning zoeken wij uitsluitend twee personen. Ben je geïnteresseerd in deze ruime woning en voldoe je aan de voorwaarden? Schrijf je dan snel in. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/26b1c96/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ3MDFhNmM5LTk0OWYtNDk3NS1hYTkxLTNkNTUzNzczNDQyMy90aHVtYm5haWxzL2Z1bGwtYTIwNDdhMjZmNmQuanBn/20261207_092516.jpg",
+        "https://p.sharinpix.com/3/50f094a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgyMWUyZGUyLTdmYzEtNGU3Mi04Nzk2LTk5MTU2OTVkYjgwNS90aHVtYm5haWxzL2Z1bGwtY2RhMmExYWNhMTUuanBn/1e61d570-9110-41f6-8495-6b76897008e2.jpg",
+        "https://p.sharinpix.com/3/f10e1cf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M0Y2EwOWFiLWJjMzItNDA5Ny05NzA1LTFjZmIxY2FhZjI4ZS90aHVtYm5haWxzL2Z1bGwtODE5YzIyZGQ3N2QuanBn/img_3079.jpeg",
+        "https://p.sharinpix.com/3/20b4989/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzg1YTQ5ZTE3LTY4YjQtNDczMS05Y2ZkLTIzNTg4OWM5NDBmYS90aHVtYm5haWxzL2Z1bGwtN2JmMGM3ZmVmYmQuanBn/img_3077.jpeg",
+        "https://p.sharinpix.com/3/825846b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdkN2QyZTA3LTJjYTYtNGI1Ni1iNjJiLTAzMmVmYjk3NjUxZS90aHVtYm5haWxzL2Z1bGwtYTE5ZjYxMTNhYjIuanBn/fcad0be9-608f-4722-b988-dde7b06d42eb.jpg"
+      ],
+      "ref_city": "Breda",
+      "distance_km": 46.4,
+      "interesting": false,
+      "first_seen": "2026-12-17T18:35:53Z"
     },
     {
       "id": "a6IPx0000001TUbMAM",
@@ -799,6 +798,32 @@
       "first_seen": "2026-12-11T01:25:42Z"
     },
     {
+      "id": "a6IPx0000001Xd3MAE",
+      "city": "Tiel",
+      "title": "Woonruimte in Tiel! 80 m²",
+      "size_m2": "80",
+      "image_url": "https://p.sharinpix.com/3/30348f7/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UwZTg1YjNmLTk0NjMtNDBmZC1iNzIzLWQ3MGUxYjU2MmM3NC90aHVtYm5haWxzL2Z1bGwtYzMxNmE1MzAxZDAuanBn/img_8934.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001Xd3MAE",
+      "lat": 51.8828245,
+      "lng": 5.423464399999999,
+      "price_text": "€537,52",
+      "description": "In Tiel hebben we een mooie zelfstandige woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 80m² beschikt over 2 slaapkamers, keuken, badkamer en een balkon/tuin. Het centrum van Tiel ligt op 5 minuutjes fietsafstand, hier vind je gezellige horeca gelegenheden en winkels. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met de regio. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €537,52 exclusief €50,27 servicekosten en nutsvoorzieningen. Voor meer informatie kun je contact opnemen met ons kantoor in Utrecht via utrecht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/30348f7/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UwZTg1YjNmLTk0NjMtNDBmZC1iNzIzLWQ3MGUxYjU2MmM3NC90aHVtYm5haWxzL2Z1bGwtYzMxNmE1MzAxZDAuanBn/img_8934.jpeg",
+        "https://p.sharinpix.com/3/ba59640/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzJkNGIxNjU2LTUxYzktNDczMy1iZjc2LTc1OTkzYzY4ZTYxZS90aHVtYm5haWxzL2Z1bGwtYjdlNmU2M2NjZjMuanBn/img_8968.jpeg",
+        "https://p.sharinpix.com/3/e4c4532/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkxNTc5ZGE2LWQyZWMtNDJmMy1hZTUxLWMxYjg4NTI4OTg5MC90aHVtYm5haWxzL2Z1bGwtNjQwNzkzMThiZjQuanBn/img_8964.jpeg",
+        "https://p.sharinpix.com/3/259b79b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgzODIxMDY1LTViMzQtNDdmNC05MDJkLTE0M2U3ZjcwZjIxOC90aHVtYm5haWxzL2Z1bGwtY2I1MzYwYTJjZGYuanBn/img_8953.jpeg",
+        "https://p.sharinpix.com/3/ba7859f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzI0ZGU2YmUxLTI0NjYtNDViNi05MzA0LWQzY2ZkMzU5MTU0NC90aHVtYm5haWxzL2Z1bGwtZjJhMjY2NjgzZjMuanBn/img_8948.jpeg",
+        "https://p.sharinpix.com/3/f7d76ba/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhjOTk1M2NkLWM1YTItNGExNy1hN2ZmLWIzN2QyN2FjMmM5NC90aHVtYm5haWxzL2Z1bGwtY2FkYjE5Y2RiNzAuanBn/img_8936.jpeg",
+        "https://p.sharinpix.com/3/d2f2c18/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IwNzc5MzhmLTEzMzUtNGZkOC1hMzAyLWU0NjRkMTE4NTcxMC90aHVtYm5haWxzL2Z1bGwtYjEwNzViODQxYjYuanBn/img_8933.jpeg",
+        "https://p.sharinpix.com/3/d01e85a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY5NmNjZjljLTZjZTgtNDBkYS04NTAyLWQ3OTVlNjI5MDkzMC90aHVtYm5haWxzL2Z1bGwtZTJmMzQzMTNkNTYuanBn/img_8930.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 31.0,
+      "interesting": false,
+      "first_seen": "2026-12-17T18:35:53Z"
+    },
+    {
       "id": "a6IPx0000001XgHMAU",
       "city": "Hardenberg",
       "title": "Woonruimte in Hardenberg 89 m²",
@@ -840,6 +865,31 @@
       "distance_km": 5.6,
       "interesting": true,
       "first_seen": "2026-12-16T18:17:59Z"
+    },
+    {
+      "id": "a6IPx0000001cXtMAI",
+      "city": "Amsterdam",
+      "title": "Woonruimte in Amsterdam - Osdorp 88 m²",
+      "size_m2": "88",
+      "image_url": "https://p.sharinpix.com/3/47d6221/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMwOTdhZDEwLWE0NGMtNDBhMy05ZjdmLWUwNWFkMjQyMzY4Yi90aHVtYm5haWxzL2Z1bGwtODdiY2ZiZmJkNjUuanBn/01a28440-c819-73c8-929d-f5f00545db85.heic",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001cXtMAI",
+      "lat": 52.35778149999999,
+      "lng": 4.8014382,
+      "price_text": "€ 534,76",
+      "description": "In Amsterdam hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 85 m2 beschikt over 3 slaapkamers, keuken, badkamer, balkon, en een berging. De woning ligt op loop/fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De maandelijkse huur bedraagt € 534,76 exclusief G/W/L en € 8,94 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Amsterdam via amsterdam@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/47d6221/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMwOTdhZDEwLWE0NGMtNDBhMy05ZjdmLWUwNWFkMjQyMzY4Yi90aHVtYm5haWxzL2Z1bGwtODdiY2ZiZmJkNjUuanBn/01a28440-c819-73c8-929d-f5f00545db85.heic",
+        "https://p.sharinpix.com/3/f1a800d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY1Zjk1MGQwLTY5NzUtNDMxNS05NTVmLTNhYzU0Y2VhN2UwZC90aHVtYm5haWxzL2Z1bGwtMGUzMDBhNWNlMTguanBn/01a28441-0b9f-760c-8c1b-1f91a3886987.heic",
+        "https://p.sharinpix.com/3/b84fcdc/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFmNjIzYjNhLTRmMjMtNGRmNi1hY2UyLTliNmZhNThmOGVmOS90aHVtYm5haWxzL2Z1bGwtZGYzYjFhMThmYzguanBn/01a28441-0ba2-72a7-9a10-f1fca89d551a.heic",
+        "https://p.sharinpix.com/3/ac28423/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzA0M2Y3Y2RlLWJmNTItNGNlMC1hM2Q5LTY0NjE1YzA1NWJjZS90aHVtYm5haWxzL2Z1bGwtMThiM2MzZjA2NmYuanBn/01a28440-c805-7467-8673-81cea98583f7.heic",
+        "https://p.sharinpix.com/3/97b6ff8/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhkMDRkNmUyLWVjYjgtNGJhNC05MzA3LWI1ZTEzMTU3MGZkMC90aHVtYm5haWxzL2Z1bGwtOGUyZTEyYjhlOWEuanBn/01a28440-c810-75ea-a8f6-2e2116cca7e4.heic",
+        "https://p.sharinpix.com/3/14c6700/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZjZTkyNWUwLWM3NzMtNDEyZi04ZDBkLWUyMDk5N2QxMjRiMS90aHVtYm5haWxzL2Z1bGwtYmRmMTE2ZTE4YjUuanBn/01a28440-c814-770c-b564-865fdf0262fc.heic",
+        "https://p.sharinpix.com/3/958d297/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Y2YjYwZDY5LTgwYmEtNDk2MC1hYmIwLTE5MWUyNDY2MDk2My90aHVtYm5haWxzL2Z1bGwtMmE4NGY2ZmJkNDAuanBn/01a28440-c816-711a-ad33-5e698adbfd72.heic"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 36.8,
+      "interesting": false,
+      "first_seen": "2026-12-17T18:35:53Z"
     },
     {
       "id": "a6ISi0000002C57MAE",
