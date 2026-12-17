@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:16:37Z",
+  "generated_at": "2026-12-17T13:28:10Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -652,28 +652,6 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
-      "id": "a6IPx0000001FD7MAM",
-      "city": "Zwijndrecht",
-      "title": "Woonruimte in Zwijndrecht 66 m²",
-      "size_m2": "66",
-      "image_url": "https://p.sharinpix.com/3/d77da54/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQyOWFiZDIxLTc3MTctNGM4OS04NTQ4LWM3NmJiOWMwZDY4ZC90aHVtYm5haWxzL2Z1bGwtMzRjMzc4YmQ2MmIuanBn/01a25b52-c933-74bf-989a-a2cea680a671.heic",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001FD7MAM",
-      "lat": 51.8222147,
-      "lng": 4.6365132,
-      "price_text": "€430",
-      "description": "In Zwijndrecht hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 66m2 beschikt over 2 slaapkamers, prima keuken, prima badkamer en twee kleine balkons. De woning ligt op loop en fietsafstand van de supermarkt en station Zwijndrecht. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met Ridderkerk en Dordrecht. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €430 exclusief G/W/L en €16,20 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Rotterdam via rotterdam@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/d77da54/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQyOWFiZDIxLTc3MTctNGM4OS04NTQ4LWM3NmJiOWMwZDY4ZC90aHVtYm5haWxzL2Z1bGwtMzRjMzc4YmQ2MmIuanBn/01a25b52-c933-74bf-989a-a2cea680a671.heic",
-        "https://p.sharinpix.com/3/388146a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzljNDJhOTQyLTQyMTItNGE2MC04Mzk0LTY3YTk0MWE0MWIwZS90aHVtYm5haWxzL2Z1bGwtNThhMzU5MDdiZjYuanBn/01a25b52-c92f-7479-b5ed-dc7d654dcf26.heic",
-        "https://p.sharinpix.com/3/4bb56d6/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzBmMzdkZDVjLWQ1MGEtNDRmZC05MmZjLWQ4YTNiZDM5MjBmZS90aHVtYm5haWxzL2Z1bGwtNzVkMGFjNzk4NzQuanBn/01a25b52-c935-729f-94f0-41964ac8ecc1.heic",
-        "https://p.sharinpix.com/3/37a4d58/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzJhOTBhYmE5LTNjZmItNDMyMC04NjgxLTU1ZWEzNzc2ZWU3MS90aHVtYm5haWxzL2Z1bGwtNzkzNTkyZGVjNjAuanBn/01a25b52-c934-73bc-8d75-cc8f1854b691.heic"
-      ],
-      "ref_city": "Rotterdam",
-      "distance_km": 15.7,
-      "interesting": true,
-      "first_seen": "2026-12-14T21:41:18Z"
-    },
-    {
       "id": "a6IPx0000001HBhMAM",
       "city": "Roermond",
       "title": "Woonruimte in Roermond",
@@ -713,6 +691,44 @@
       "distance_km": 15.7,
       "interesting": true,
       "first_seen": "2026-12-11T01:25:42Z"
+    },
+    {
+      "id": "a6IPx0000001LK9MAM",
+      "city": "Nijmegen",
+      "title": "Woonruimte in Nijmegen 85 m²",
+      "size_m2": "85",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001LK9MAM",
+      "lat": 51.8284417,
+      "lng": 5.8111128,
+      "price_text": "€580",
+      "description": "In Nijmegen hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. 4kamer woning van ca. 85 m2 beschikt over 2 slaapkamers, keuken, badkamer, apart toilet, en balkon. De woningen liggen op ca. 10 minuten lopen van het centrum van Nijmegen met diverse winkels, supermarkten en openbaar vervoer. In de buurt is er voldoende gratis parkeergelegenheid. De maandelijkse huur bedraagt €580 exclusief G/W/L en €76,99 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Arnhem via arnhem@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
+      "images": [
+        "/servlet/servlet.FileDownload?file=null"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 55.5,
+      "interesting": false,
+      "first_seen": "2026-12-17T13:28:10Z"
+    },
+    {
+      "id": "a6IPx0000001QYLMA2",
+      "city": "Breda",
+      "title": "Woonruimte in Breda. 124 m²",
+      "size_m2": "124",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001QYLMA2",
+      "lat": 51.5932639,
+      "lng": 4.810844299999999,
+      "price_text": "€205,",
+      "description": "We hebben een ruime woning beschikbaar in Breda op basis van tijdelijke verhuur. Deze woning begint op basis van antikraak, en wanneer de leegstandsvergunning rond is wordt dit omgezet naar tijdelijke verhuur. Deze woning van 124m2 heeft een ruime woonkamer, aparte keuken en meerdere slaapkamers. Ook is er een ruime tuin aanwezig. De woning ligt op fietsafstand van het centrum van Breda en op loopafstand van verschillende winkels. Ook is er een station in de buurt. De maandvergoeding start op €205,- exclusief en zal bij tijdelijke verhuur overgaan op €611,40 exclusief nutsvoorzieningen. Voor meer informatie kun je contact opnemen met ons kantoor in Den Bosch via denbosch@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
+      "images": [
+        "/servlet/servlet.FileDownload?file=null"
+      ],
+      "ref_city": "Breda",
+      "distance_km": 3.8,
+      "interesting": true,
+      "first_seen": "2026-12-17T13:28:10Z"
     },
     {
       "id": "a6IPx0000001RB3MAM",
