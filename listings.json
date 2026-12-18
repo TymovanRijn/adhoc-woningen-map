@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:14:44Z",
+  "generated_at": "2026-12-18T13:59:40Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -494,6 +494,28 @@
       "first_seen": "2026-12-17T18:35:53Z"
     },
     {
+      "id": "a6IPx0000000ua5MAA",
+      "city": "Marum",
+      "title": "Woonruimte in Marum 88 m²",
+      "size_m2": "88",
+      "image_url": "https://p.sharinpix.com/3/61c6755/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdmNjJiNmQwLTgwODItNDNhZS04OWE2LTdlYWQzNWFkNTRkMi90aHVtYm5haWxzL2Z1bGwtNDZhMjI2MTgyMjUuanBn/img_7358.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000ua5MAA",
+      "lat": 53.1471229,
+      "lng": 6.270348800000001,
+      "price_text": "€511,00",
+      "description": "In Marum hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 88 m2 beschikt over minimaal 2 slaapkamers, een keuken, badkamer, apart toilet en een tuin. De woning ligt op 10 minuten loopafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met stad Groningen. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €511,00 exclusief G/W/L en €3,25 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via groningen@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/61c6755/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdmNjJiNmQwLTgwODItNDNhZS04OWE2LTdlYWQzNWFkNTRkMi90aHVtYm5haWxzL2Z1bGwtNDZhMjI2MTgyMjUuanBn/img_7358.jpeg",
+        "https://p.sharinpix.com/3/4a40db9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcwYjY2NTJlLTVkZDQtNDZkZi04NjMzLTVhMDUxNjcxNjMxOC90aHVtYm5haWxzL2Z1bGwtMjFmZDIxYzQ2MmYuanBn/img_7356.jpeg",
+        "https://p.sharinpix.com/3/2ba0e18/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhhOGQ1ZWViLWY3ZmItNDM0OS05M2NiLWZkM2Q0ODE2YTkwNC90aHVtYm5haWxzL2Z1bGwtNTFkMzQzOTY0NTYuanBn/img_7380.jpeg",
+        "https://p.sharinpix.com/3/8356ef2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2QwMWEwYzNlLWIyYmQtNGM0NS1hN2Y4LWZjY2MxZjQ3MmVlZC90aHVtYm5haWxzL2Z1bGwtYTJjYWI1MjQyZmUuanBn/img_7376.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 140.8,
+      "interesting": false,
+      "first_seen": "2026-12-18T13:59:40Z"
+    },
+    {
       "id": "a6IPx0000000vSvMAI",
       "city": "Uithuizen",
       "title": "Woonruimte in Uithuizen 87 m²",
@@ -707,25 +729,6 @@
       "first_seen": "2026-12-17T13:28:10Z"
     },
     {
-      "id": "a6IPx0000001RB3MAM",
-      "city": "Raalte",
-      "title": "Woonruimte in Raalte 131 m²",
-      "size_m2": "131",
-      "image_url": "https://p.sharinpix.com/3/dcd1ab0/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ4NWJhYTU5LThjNzItNDAzNy04ODk3LWI1YWE3ODAzNzQyMC90aHVtYm5haWxzL2Z1bGwtMjcwN2U2NDE5ODYuanBn/img_9736.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001RB3MAM",
-      "lat": 52.3913243,
-      "lng": 6.2760357,
-      "price_text": "€500",
-      "description": "In Raalte hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze eengezinswoning van ca. 131 m2 beschikt over 4 slaapkamers, keuken, badkamer, apart toilet, tuin en een zolder. De woning ligt op fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De maandelijkse huur bedraagt €500 exclusief G/W/L. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via zwolle@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "/servlet/servlet.FileDownload?file=null"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 85.4,
-      "interesting": false,
-      "first_seen": "2026-12-11T01:25:42Z"
-    },
-    {
       "id": "a6IPx0000001RhJMAU",
       "city": "Schijndel",
       "title": "Woonruimte in Schijndel.",
@@ -867,29 +870,28 @@
       "first_seen": "2026-12-16T18:17:59Z"
     },
     {
-      "id": "a6IPx0000001cXtMAI",
-      "city": "Amsterdam",
-      "title": "Woonruimte in Amsterdam - Osdorp 88 m²",
-      "size_m2": "88",
-      "image_url": "https://p.sharinpix.com/3/47d6221/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMwOTdhZDEwLWE0NGMtNDBhMy05ZjdmLWUwNWFkMjQyMzY4Yi90aHVtYm5haWxzL2Z1bGwtODdiY2ZiZmJkNjUuanBn/01a28440-c819-73c8-929d-f5f00545db85.heic",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001cXtMAI",
-      "lat": 52.35778149999999,
-      "lng": 4.8014382,
-      "price_text": "€ 534,76",
-      "description": "In Amsterdam hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 85 m2 beschikt over 3 slaapkamers, keuken, badkamer, balkon, en een berging. De woning ligt op loop/fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De maandelijkse huur bedraagt € 534,76 exclusief G/W/L en € 8,94 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Amsterdam via amsterdam@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "id": "a6IPx0000001cZVMAY",
+      "city": "Maastricht",
+      "title": "Woonruimte in Maastricht 69 m²",
+      "size_m2": "69",
+      "image_url": "https://p.sharinpix.com/3/6df6bdc/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzVmNjY4Y2QxLTMxNmQtNDE5ZS05ZDZmLWJhM2ZlYTAyZTdkZC90aHVtYm5haWxzL2Z1bGwtYzBkNjk3YTYyN2UuanBn/img_4283.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001cZVMAY",
+      "lat": 50.85233909999999,
+      "lng": 5.6552051,
+      "price_text": "€ 400,",
+      "description": "In Maastricht, in de gezellige wijk Pottenberg, hebben wij een fijne woonruimte beschikbaar op basis van tijdelijke verhuur. Dit appartement van ca. 69 m² is gelegen op de tweede verdieping en beschikt over een ruime woonkamer met twee gedeelten, twee slaapkamers, een keuken, een doucheruimte met wastafel en wasmachineaansluiting en een separaat toilet. Daarnaast is er een balkon met een extra afsluitbare bergruimte. De bijbehorende berging bevindt zich in de gemeenschappelijke kelder. De wijk Pottenberg is een prettige woonomgeving met diverse voorzieningen in de buurt. Het centrum van Maastricht is bovendien goed bereikbaar. De maandelijkse huur bedraagt € 400,- exclusief gas, water en elektra. De servicekosten bedragen € 21,45 per maand. Voor meer informatie kun je contact opnemen met ons kantoor in Maastricht via maastricht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
       "images": [
-        "https://p.sharinpix.com/3/47d6221/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMwOTdhZDEwLWE0NGMtNDBhMy05ZjdmLWUwNWFkMjQyMzY4Yi90aHVtYm5haWxzL2Z1bGwtODdiY2ZiZmJkNjUuanBn/01a28440-c819-73c8-929d-f5f00545db85.heic",
-        "https://p.sharinpix.com/3/f1a800d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY1Zjk1MGQwLTY5NzUtNDMxNS05NTVmLTNhYzU0Y2VhN2UwZC90aHVtYm5haWxzL2Z1bGwtMGUzMDBhNWNlMTguanBn/01a28441-0b9f-760c-8c1b-1f91a3886987.heic",
-        "https://p.sharinpix.com/3/b84fcdc/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFmNjIzYjNhLTRmMjMtNGRmNi1hY2UyLTliNmZhNThmOGVmOS90aHVtYm5haWxzL2Z1bGwtZGYzYjFhMThmYzguanBn/01a28441-0ba2-72a7-9a10-f1fca89d551a.heic",
-        "https://p.sharinpix.com/3/ac28423/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzA0M2Y3Y2RlLWJmNTItNGNlMC1hM2Q5LTY0NjE1YzA1NWJjZS90aHVtYm5haWxzL2Z1bGwtMThiM2MzZjA2NmYuanBn/01a28440-c805-7467-8673-81cea98583f7.heic",
-        "https://p.sharinpix.com/3/97b6ff8/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhkMDRkNmUyLWVjYjgtNGJhNC05MzA3LWI1ZTEzMTU3MGZkMC90aHVtYm5haWxzL2Z1bGwtOGUyZTEyYjhlOWEuanBn/01a28440-c810-75ea-a8f6-2e2116cca7e4.heic",
-        "https://p.sharinpix.com/3/14c6700/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZjZTkyNWUwLWM3NzMtNDEyZi04ZDBkLWUyMDk5N2QxMjRiMS90aHVtYm5haWxzL2Z1bGwtYmRmMTE2ZTE4YjUuanBn/01a28440-c814-770c-b564-865fdf0262fc.heic",
-        "https://p.sharinpix.com/3/958d297/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Y2YjYwZDY5LTgwYmEtNDk2MC1hYmIwLTE5MWUyNDY2MDk2My90aHVtYm5haWxzL2Z1bGwtMmE4NGY2ZmJkNDAuanBn/01a28440-c816-711a-ad33-5e698adbfd72.heic"
+        "https://p.sharinpix.com/3/6df6bdc/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzVmNjY4Y2QxLTMxNmQtNDE5ZS05ZDZmLWJhM2ZlYTAyZTdkZC90aHVtYm5haWxzL2Z1bGwtYzBkNjk3YTYyN2UuanBn/img_4283.jpeg",
+        "https://p.sharinpix.com/3/9f37383/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2EzZTk5NzBlLWNkOGEtNDM0MS1hYWJlLWE5YzU3ZTkzYzRmNC90aHVtYm5haWxzL2Z1bGwtZmI5MWQyMDAzZDcuanBn/img_4278.jpeg",
+        "https://p.sharinpix.com/3/a188e94/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQwNmM0NDk2LTFjNzUtNDdmMC05Zjg4LWU1NWNkOTFmMDhhYi90aHVtYm5haWxzL2Z1bGwtZTU4MDIzYjgwZDYuanBn/img_4274.jpeg",
+        "https://p.sharinpix.com/3/ad6af3c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdlMWQyZmFkLTYwMTctNDgzYy04ODA3LTZmNDg2MjdlMTFiZC90aHVtYm5haWxzL2Z1bGwtZDcwNmFjNzgyMjEuanBn/img_4281.jpeg",
+        "https://p.sharinpix.com/3/04fcc42/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2EyYmZhZjM3LTVkZjMtNDQ4Ni04NThjLWIyYjY3Zjk0ZWQzMS90aHVtYm5haWxzL2Z1bGwtODgzNGFiNmRhZWQuanBn/img_4284.jpeg",
+        "https://p.sharinpix.com/3/4a3fa85/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2EwNzljMDJkLWYzMTktNDA1OC04YmYxLTc3ODI4ZTNlZThlZS90aHVtYm5haWxzL2Z1bGwtN2NkMTYwMjYxMzMuanBn/img_4289.jpeg"
       ],
-      "ref_city": "Utrecht",
-      "distance_km": 36.8,
+      "ref_city": "Breda",
+      "distance_km": 101.1,
       "interesting": false,
-      "first_seen": "2026-12-17T18:35:53Z"
+      "first_seen": "2026-12-18T13:59:40Z"
     },
     {
       "id": "a6ISi0000002C57MAE",
@@ -966,6 +968,29 @@
       "distance_km": 44.2,
       "interesting": false,
       "first_seen": "2026-12-02T08:01:25Z"
+    },
+    {
+      "id": "a6ISi0000003RTVMA2",
+      "city": "Den Haag",
+      "title": "Tijdelijk huren Den Haag 62 m²",
+      "size_m2": "62",
+      "image_url": "/servlet/servlet.FileDownload?file=00PSi00000DpZR9MAN",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000003RTVMA2",
+      "lat": 52.04081069999999,
+      "lng": 4.2509431,
+      "price_text": "€477,20",
+      "description": "In Den Haag hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 2-kamer woning van ca. 60 m² beschikt over een ruime woonkamer, aparte slaapkamer, een balkon, een aparte toilet en een badkamer. Er ligt nog geen vloer in de woning, maar er zit zeker potentie in om er iets heel moois van te maken. De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. Ook de snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met de regio. De maandelijkse huur bedraagt €477,20 exclusief G/W/L. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
+      "images": [
+        "/servlet/servlet.FileDownload?file=00PSi00000DpZR9MAN",
+        "/servlet/servlet.FileDownload?file=00PSi00000DpUo1MAF",
+        "/servlet/servlet.FileDownload?file=00PSi00000DppNZMAZ",
+        "/servlet/servlet.FileDownload?file=00PSi00000DppVdMAJ",
+        "/servlet/servlet.FileDownload?file=00PSi00000EJnTGMA1"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 20.2,
+      "interesting": true,
+      "first_seen": "2026-12-18T13:59:40Z"
     },
     {
       "id": "a6ISi0000003ji9MAA",
