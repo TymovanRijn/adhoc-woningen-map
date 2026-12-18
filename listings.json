@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:59:40Z",
+  "generated_at": "2026-12-18T18:45:29Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -729,27 +729,30 @@
       "first_seen": "2026-12-17T13:28:10Z"
     },
     {
-      "id": "a6IPx0000001RhJMAU",
-      "city": "Schijndel",
-      "title": "Woonruimte in Schijndel.",
-      "size_m2": "",
-      "image_url": "https://p.sharinpix.com/3/26b1c96/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ3MDFhNmM5LTk0OWYtNDk3NS1hYTkxLTNkNTUzNzczNDQyMy90aHVtYm5haWxzL2Z1bGwtYTIwNDdhMjZmNmQuanBn/20261207_092516.jpg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001RhJMAU",
-      "lat": 51.6148964,
-      "lng": 5.4364621,
-      "price_text": "€ 750,",
-      "description": "Ben je op zoek naar een ruime en fijne woning op een goede locatie? Dan is deze woning in Schijndel zeker het bekijken waard! De woning beschikt over maar liefst 250 m² woonoppervlakte en biedt volop ruimte en comfort. Met twee ruime woonkamers, een aparte keuken, meerdere slaapkamers en een badkamer voorzien van zowel een ligbad als een douche, is er voldoende leefruimte om prettig te wonen. Ook buiten is het heerlijk vertoeven. De woning beschikt over een fijne tuin met een praktisch schuurtje, ideaal voor extra opslag of het stallen van spullen. Locatie en bereikbaarheid De woning is gelegen in Schijndel, met diverse voorzieningen in de directe omgeving. Denk hierbij aan winkels, supermarkten en andere dagelijkse voorzieningen. Daarnaast heeft Schijndel een goede busverbinding met zowel Den Bosch als Veghel, waardoor ook omliggende plaatsen goed bereikbaar zijn. Huurvoorwaarden en kosten Huurprijs: € 750,- per maand Servicekosten: € 200,- per maand Totale maandelijkse kosten: € 950,- Let op: Voor deze woning zoeken wij uitsluitend twee personen. Ben je geïnteresseerd in deze ruime woning en voldoe je aan de voorwaarden? Schrijf je dan snel in. Meer woningen bekijken? Klik hier!",
+      "id": "a6IPx0000001MUjMAM",
+      "city": "Hardenberg",
+      "title": "Woonruimte in Hardenberg 76 m²",
+      "size_m2": "76",
+      "image_url": "https://p.sharinpix.com/3/bec2ec4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcyYmViYWFmLWMyMWQtNGZiMS04YWRlLWMwMTU2ZDcwMjJiNC90aHVtYm5haWxzL2Z1bGwtZjkzNTFlOTA1NDIuanBn/img_4203.jpeg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001MUjMAM",
+      "lat": 52.5728275,
+      "lng": 6.606475499999999,
+      "price_text": "€400,",
+      "description": "In Hardenberg hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 76m2 beschikt over 2 slaapkamers, aparte keuken, badkamer, apart toilet, balkon en een berging. De woning ligt op enkele minuten fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer.  De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding. In de buurt is er voldoende gratis parkeergelegenheid. De maandelijkse huur bedraagt €400,- excl. G/W/L en €139,- servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via Zwolle@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
       "images": [
-        "https://p.sharinpix.com/3/26b1c96/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ3MDFhNmM5LTk0OWYtNDk3NS1hYTkxLTNkNTUzNzczNDQyMy90aHVtYm5haWxzL2Z1bGwtYTIwNDdhMjZmNmQuanBn/20261207_092516.jpg",
-        "https://p.sharinpix.com/3/50f094a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgyMWUyZGUyLTdmYzEtNGU3Mi04Nzk2LTk5MTU2OTVkYjgwNS90aHVtYm5haWxzL2Z1bGwtY2RhMmExYWNhMTUuanBn/1e61d570-9110-41f6-8495-6b76897008e2.jpg",
-        "https://p.sharinpix.com/3/f10e1cf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M0Y2EwOWFiLWJjMzItNDA5Ny05NzA1LTFjZmIxY2FhZjI4ZS90aHVtYm5haWxzL2Z1bGwtODE5YzIyZGQ3N2QuanBn/img_3079.jpeg",
-        "https://p.sharinpix.com/3/20b4989/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzg1YTQ5ZTE3LTY4YjQtNDczMS05Y2ZkLTIzNTg4OWM5NDBmYS90aHVtYm5haWxzL2Z1bGwtN2JmMGM3ZmVmYmQuanBn/img_3077.jpeg",
-        "https://p.sharinpix.com/3/825846b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdkN2QyZTA3LTJjYTYtNGI1Ni1iNjJiLTAzMmVmYjk3NjUxZS90aHVtYm5haWxzL2Z1bGwtYTE5ZjYxMTNhYjIuanBn/fcad0be9-608f-4722-b988-dde7b06d42eb.jpg"
+        "https://p.sharinpix.com/3/bec2ec4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcyYmViYWFmLWMyMWQtNGZiMS04YWRlLWMwMTU2ZDcwMjJiNC90aHVtYm5haWxzL2Z1bGwtZjkzNTFlOTA1NDIuanBn/img_4203.jpeg",
+        "https://p.sharinpix.com/3/dbc6203/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M3MTQ2MzVmLTU3YmItNGQwMC1hZGIwLWVlZmRiMmY2NTcxZi90aHVtYm5haWxzL2Z1bGwtNmM1MmFhOTBkYjAuanBn/img_4195.jpeg",
+        "https://p.sharinpix.com/3/328ebcc/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFjZWUwZDA4LWRkYzctNGQ5Mi04MzZiLWY1NWUwMmIyMTFiOC90aHVtYm5haWxzL2Z1bGwtMmM2NzIzMGY3NjQuanBn/img_4194.jpeg",
+        "https://p.sharinpix.com/3/923a771/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdiN2E4YzMxLWY1ZTMtNGI2Mi05YmIyLTBmODJlNjM3MDEzMi90aHVtYm5haWxzL2Z1bGwtZTUxNjUwNDBjMTUuanBn/img_4207.jpeg",
+        "https://p.sharinpix.com/3/87218bd/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2YwY2M4ZWM1LWMyYzEtNGMxOC04Y2EzLTdiMGNhNmY0OTlhNS90aHVtYm5haWxzL2Z1bGwtMThmMDI1YzZmZGMuanBn/img_4205.jpeg",
+        "https://p.sharinpix.com/3/06f0256/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMxODA0Y2IxLTk3NTYtNDhjZC05NmQ3LTQ4ZTc2MWE5MGY0Yi90aHVtYm5haWxzL2Z1bGwtNzE2NGIwNzQ5MmIuanBn/img_4204.jpeg",
+        "https://p.sharinpix.com/3/5d2a9db/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQxOTY0NDM2LTMyNWItNDQ0ZS04ZDk4LWY2ODJhOTA0OTU4OC90aHVtYm5haWxzL2Z1bGwtMjAzM2ExY2I5NDQuanBn/img_4200.jpeg",
+        "https://p.sharinpix.com/3/0b0af5e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2FmZGY2ZThiLTBiODQtNGQ4ZS1hOTY5LWM1MTNhYmRlMzI3Mi90aHVtYm5haWxzL2Z1bGwtZjYxMTE0NjhiOTMuanBn/img_4208.jpeg"
       ],
-      "ref_city": "Breda",
-      "distance_km": 46.4,
+      "ref_city": "Utrecht",
+      "distance_km": 114.3,
       "interesting": false,
-      "first_seen": "2026-12-17T18:35:53Z"
+      "first_seen": "2026-12-18T18:45:29Z"
     },
     {
       "id": "a6IPx0000001TUbMAM",
