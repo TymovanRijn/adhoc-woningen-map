@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:18:52Z",
+  "generated_at": "2026-12-22T18:03:00Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -99,31 +99,6 @@
       "distance_km": 108.4,
       "interesting": false,
       "first_seen": "2026-12-11T01:25:42Z"
-    },
-    {
-      "id": "a6IPx00000004y5MAA",
-      "city": "'s-Gravenzande",
-      "title": "Woonruimte in 's- Gravenzande 58 m²",
-      "size_m2": "58",
-      "image_url": "https://p.sharinpix.com/3/25c941e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzEzOTgyOTQ2LWUwNzItNGVjYy05NGY3LWI2N2IzYjk1MjA3OC90aHVtYm5haWxzL2Z1bGwtNjVmNDJjMTk0YzYuanBn/01a144c0-6776-72d2-9fb9-deb2084bb542.jpg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx00000004y5MAA",
-      "lat": 51.9988132,
-      "lng": 4.1629698,
-      "price_text": "€682,96",
-      "description": "In ‘s-Gravenzande krijgen we binnenkort een vergelijkbare  leuke woonruimte beschikbaar op basis van tijdelijke verhuur. Deze 2-kamerwoning van ca. 58 m2 beschikt over 1 slaapkamer, een keuken, een badkamer, een apart toilet en een tuin. ‘s-Gravenzande is een gezellig kustdorp in het Westland, met het strand en de duinen op fietsafstand. De woning ligt op loopafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De uitvalswegen naar Den Haag en Rotterdam zijn binnen enkele autominuten te bereiken. Let op: De woning komt binnenkort De maandelijkse huur bedraagt €682,96 exclusief nutsvoorzieningen en €4,54 servicekosten. Deze woning is beschikbaar voor woningzoekenden uit het Westland. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/25c941e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzEzOTgyOTQ2LWUwNzItNGVjYy05NGY3LWI2N2IzYjk1MjA3OC90aHVtYm5haWxzL2Z1bGwtNjVmNDJjMTk0YzYuanBn/01a144c0-6776-72d2-9fb9-deb2084bb542.jpg",
-        "https://p.sharinpix.com/3/b395291/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ2ZDNlZWNlLWE3ZWEtNDY3OS04MmYxLWE0MDQ1MjhjNTkyMS90aHVtYm5haWxzL2Z1bGwtOGU0NDUzMzZiOGMuanBn/01a144c0-677b-719f-bd01-a28db4e16777.jpg",
-        "https://p.sharinpix.com/3/0968fb2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzU5MTA5Y2Y2LWNhODgtNDUyNC04NGU1LWJlZDA0ZjRjYTc3Zi90aHVtYm5haWxzL2Z1bGwtZGMzM2MwNjQwYTkuanBn/01a144c0-6775-72c9-80e6-62c5e1c19265.jpg",
-        "https://p.sharinpix.com/3/97bf00a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2FlYjFhZTZhLTJlMzAtNGYwNC1hNGM3LWFhZWM1NzU2YjliZC90aHVtYm5haWxzL2Z1bGwtNzVhOGU5YWYxM2EuanBn/01a144c0-6772-7686-8aaf-8c1e3f086e42.jpg",
-        "https://p.sharinpix.com/3/bb9e394/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgxMzcyZTlmLTMzYjEtNGU4ZC04MTc5LTY0NGRmMjMwYTg2ZC90aHVtYm5haWxzL2Z1bGwtODJmNDJhZWI2NDIuanBn/01a144c0-6774-741f-8394-31d68c3cab8e.jpg",
-        "https://p.sharinpix.com/3/5eebe7f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzk0NzdhOGQ0LTc3ZjItNDRhYi1iNGZkLTAyYTkxNzY1NTc3Yi90aHVtYm5haWxzL2Z1bGwtMGMwM2M4YWUwN2EuanBn/01a144c0-6768-76fb-a82c-16ab890e52b5.jpg",
-        "https://p.sharinpix.com/3/79fd702/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMyODcyZjZiLWRmMGYtNDA2Ny04OWUxLWQ2MzVhNDNlZDAyZi90aHVtYm5haWxzL2Z1bGwtYzBiOGNlYzUzZWIuanBn/01a144c0-6778-715f-bcb1-5287ee42229b.jpg"
-      ],
-      "ref_city": "Rotterdam",
-      "distance_km": 23.1,
-      "interesting": true,
-      "first_seen": "2026-11-12T19:06:39Z"
     },
     {
       "id": "a6IPx00000007ZNMAY",
@@ -278,6 +253,28 @@
       "distance_km": 109.3,
       "interesting": false,
       "first_seen": "2026-11-12T19:06:39Z"
+    },
+    {
+      "id": "a6IPx0000000a9xMAA",
+      "city": "Waalre",
+      "title": "Woonruimte in Waalre 56 m²",
+      "size_m2": "56",
+      "image_url": "https://p.sharinpix.com/3/e539116/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzg2ZjYzODE5LTBhMzQtNDNhZS05Y2JjLTRlNzg0ZjE1NDM0MS90aHVtYm5haWxzL2Z1bGwtOTM1NWM5ZmFiMDQuanBn/1f4e4df5-d4ec-4eb3-91c5-dce9735a94d4.jpg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000a9xMAA",
+      "lat": 51.3891283,
+      "lng": 5.4428798,
+      "price_text": "€ 500,",
+      "description": "In Waalre bieden wij zelfstandige appartementen aan met een woonoppervlakte van circa 63 m², voorzien van een lichte woonkamer met open keuken en een nette slaapkamer. Afhankelijk van het appartement beschik je bovendien over een eigen tuin of balkon, en op het terrein zijn eigen parkeerplaatsen en een gezamenlijke fietsenstalling aanwezig. De appartementen liggen in Waalre, een groen en rustig dorp net ten zuiden van Eindhoven in de regio Zuidoost-Brabant. Met de fiets ben je in korte tijd in Eindhoven en ligt ook het gezellige dorpscentrum vlakbij, terwijl de bushalte direct voor de deur je eenvoudig naar werk, studie of de stad brengt. De appartementen worden aangeboden op basis van tijdelijke verhuur. De maandelijkse huur bedraagt € 500,- per maand, exclusief nutsvoorzieningen. Interesse? Meld je hieronder aan. Voor meer informatie kun je contact opnemen met ons kantoor in Den Bosch via denbosch@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/e539116/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzg2ZjYzODE5LTBhMzQtNDNhZS05Y2JjLTRlNzg0ZjE1NDM0MS90aHVtYm5haWxzL2Z1bGwtOTM1NWM5ZmFiMDQuanBn/1f4e4df5-d4ec-4eb3-91c5-dce9735a94d4.jpg",
+        "https://p.sharinpix.com/3/4df449d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M4NzdiYjZhLWU2MWQtNDk5OS1hZDQzLTYyM2U3YjAwYjkyYS90aHVtYm5haWxzL2Z1bGwtNzAxODlmNjUwNjIuanBn/b4e1a752-0a21-4ced-bc40-edfdb1a06065.jpg",
+        "https://p.sharinpix.com/3/5ef9db9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZjYWFiZTE2LTA4ZjktNDQwNS04NWEyLWNiMjNkOTI2ZmEzNS90aHVtYm5haWxzL2Z1bGwtODUxYThhODI1ZWUuanBn/a92866c3-f404-4a04-a4a5-c4922e248560.jpg",
+        "https://p.sharinpix.com/3/25df5c1/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzM1NzFhY2U2LWE0NDUtNDJjYy04MzJjLWNmMjVmYjM2N2I4Yy90aHVtYm5haWxzL2Z1bGwtYjJkZGJlMTEwZjMuanBn/63a13500-16f2-4d55-a0a7-95e0403b2829.jpg"
+      ],
+      "ref_city": "Breda",
+      "distance_km": 50.9,
+      "interesting": false,
+      "first_seen": "2026-12-22T18:03:00Z"
     },
     {
       "id": "a6IPx0000000gwvMAA",
@@ -802,7 +799,7 @@
     {
       "id": "a6IPx0000001Xd3MAE",
       "city": "Tiel",
-      "title": "Woonruimte in Tiel! 80 m²",
+      "title": "Woonruimte in Tiel 80 m²",
       "size_m2": "80",
       "image_url": "https://p.sharinpix.com/3/30348f7/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UwZTg1YjNmLTk0NjMtNDBmZC1iNzIzLWQ3MGUxYjU2MmM3NC90aHVtYm5haWxzL2Z1bGwtYzMxNmE1MzAxZDAuanBn/img_8934.jpeg",
       "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001Xd3MAE",
@@ -869,6 +866,25 @@
       "first_seen": "2026-12-16T18:17:59Z"
     },
     {
+      "id": "a6IPx0000001fvZMAQ",
+      "city": "Rijswijk",
+      "title": "Woonruimte in Rijswijk 60 m²",
+      "size_m2": "60",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001fvZMAQ",
+      "lat": 52.04524139999999,
+      "lng": 4.336092,
+      "price_text": "€498",
+      "description": "In Rijswijk hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 60 m2 beschikt over slaapkamer, keuken, badkamer, apart toilet, balkon, tuin en een berging.  De woning ligt op loop/fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer.  In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €498 exclusief G/W/L en €20,65 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "/servlet/servlet.FileDownload?file=null"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 16.6,
+      "interesting": true,
+      "first_seen": "2026-12-22T18:03:00Z"
+    },
+    {
       "id": "a6ISi0000002C57MAE",
       "city": "Rhenen",
       "title": "Woonruimte in Rhenen 74 m²",
@@ -888,27 +904,6 @@
       "distance_km": 33.7,
       "interesting": false,
       "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
-      "id": "a6ISi0000002jU5MAI",
-      "city": "Meppel",
-      "title": "Woning in Meppel 20 m²",
-      "size_m2": "20",
-      "image_url": "https://p.sharinpix.com/3/093d971/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E2NjYzM2NkLWVlOWQtNGMyMi04MGNhLTRlYjYyZDAxMDRjOC90aHVtYm5haWxzL2Z1bGwtY2I0NmNiYWJmZDcuanBn/b3e7803e-0810-4005-b326-55ee94aaaa43.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000002jU5MAI",
-      "lat": 52.6943255,
-      "lng": 6.1925912,
-      "price_text": "€450,",
-      "description": "In Meppel hebben wij meerdere leuke woonruimtes beschikbaar op basis van tijdelijke verhuur. Je krijgt de beschikking over een ruimte van ca. 25 m² tot 35 m² met een eigen wastafel; de overige voorzieningen, zoals de keuken, douches en toiletten, deel je met je medebewoners. Het pand ligt op loopafstand van het gezellige centrum van Meppel, waar je diverse winkels en horecagelegenheden vindt. Daarnaast bevindt het station van Meppel zich slechts enkele straten verderop, met gemakkelijke verbindingen naar onder andere Zwolle en Leeuwarden. De maandelijkse huur bedraagt €450,- exclusief nutsvoorzieningen en servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Zwolle via zwolle@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/093d971/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E2NjYzM2NkLWVlOWQtNGMyMi04MGNhLTRlYjYyZDAxMDRjOC90aHVtYm5haWxzL2Z1bGwtY2I0NmNiYWJmZDcuanBn/b3e7803e-0810-4005-b326-55ee94aaaa43.jpeg",
-        "https://p.sharinpix.com/3/99ce8e2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzliNTNjNDI5LTE3MGItNDYyMi04OWQyLWM3NTk3ZTEyMWQ2Zi90aHVtYm5haWxzL2Z1bGwtYzU0Y2IwOGI1MGYuanBn/e3282f08-fd9c-462f-ab11-a9bc82008357.jpeg",
-        "https://p.sharinpix.com/3/5631b27/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UwNTIzYjNhLTljMDAtNGZlYi1iZWUxLWNjNTY0OWZmMWY1ZC90aHVtYm5haWxzL2Z1bGwtNmY2Mjc1NjE4ZmMuanBn/e5489de2-cc89-42fe-8aaf-137e844b3560.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 98.9,
-      "interesting": false,
-      "first_seen": "2026-12-21T16:48:26Z"
     },
     {
       "id": "a6ISi0000002nuHMAQ",
@@ -1069,29 +1064,6 @@
       "distance_km": 46.3,
       "interesting": false,
       "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
-      "id": "a6ISi0000005Q1tMAE",
-      "city": "Maastricht",
-      "title": "Woonruimte in Maastricht 69 m²",
-      "size_m2": "69",
-      "image_url": "https://p.sharinpix.com/3/cff607b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkwMWRiM2NkLTRhYzYtNGVmNi04NWU5LWNkZDIwZDk1ZmExYy90aHVtYm5haWxzL2Z1bGwtNWVmNDE4YWM4YTMuanBn/01a298fd-691e-739a-8681-25f3dc8b39e2.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000005Q1tMAE",
-      "lat": 50.8521617,
-      "lng": 5.6548662,
-      "price_text": "€ 400,",
-      "description": "In Maastricht, in de gezellige wijk Pottenberg, hebben wij een fijne woonruimte beschikbaar op basis van tijdelijke verhuur. Dit appartement van ca. 69 m² is gelegen op de tweede verdieping en beschikt over een ruime woonkamer met twee gedeelten, twee slaapkamers, een keuken, een doucheruimte met wastafel en wasmachineaansluiting en een separaat toilet. Daarnaast is er een balkon met een extra afsluitbare bergruimte. De bijbehorende berging bevindt zich in de gemeenschappelijke kelder. De wijk Pottenberg is een prettige woonomgeving met diverse voorzieningen in de buurt. Het centrum van Maastricht is bovendien goed bereikbaar. De maandelijkse huur bedraagt € 400,- exclusief gas, water en elektra. De servicekosten bedragen € 21,45 per maand. Voor meer informatie kun je contact opnemen met ons kantoor in Maastricht via maastricht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/cff607b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkwMWRiM2NkLTRhYzYtNGVmNi04NWU5LWNkZDIwZDk1ZmExYy90aHVtYm5haWxzL2Z1bGwtNWVmNDE4YWM4YTMuanBn/01a298fd-691e-739a-8681-25f3dc8b39e2.jpeg",
-        "https://p.sharinpix.com/3/41babaf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMxMDQyY2I2LTA4NDUtNDFlMy1hNjIwLTk2NzAyZjhiNDk1ZC90aHVtYm5haWxzL2Z1bGwtNmRmZDE5MWUzYTcuanBn/01a298fd-051a-70dd-8f43-bd4bbd84f268.jpeg",
-        "https://p.sharinpix.com/3/375a725/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQzN2QyMTg3LTE5NjYtNDM3Zi1hMjJhLThkOGE1NWM4ZmI3OC90aHVtYm5haWxzL2Z1bGwtNzg4MTY2MDhmN2IuanBn/01a298fe-1505-732d-9ebe-03f06f66b4b1.jpeg",
-        "https://p.sharinpix.com/3/e71c6a3/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdlNmVjYmVlLTBhOTgtNGRjNi05OWI4LTJjY2VlNmIwOGIzNC90aHVtYm5haWxzL2Z1bGwtNmY5YTI5ZjU1NWMuanBn/01a298fe-2dc0-751d-acf2-cc70e73385a3.jpeg",
-        "https://p.sharinpix.com/3/eac7114/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzZhODNkODViLTE2OWEtNDVlZi1iYzM0LTE2NzM3OWY0YjdjNC90aHVtYm5haWxzL2Z1bGwtMTcxNDY4YjU2MGQuanBn/01a298fe-fb3a-7690-a70f-fc79d5b818d5.jpeg"
-      ],
-      "ref_city": "Breda",
-      "distance_km": 101.1,
-      "interesting": false,
-      "first_seen": "2026-12-21T16:48:26Z"
     }
   ]
 }
