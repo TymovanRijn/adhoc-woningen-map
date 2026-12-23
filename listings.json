@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:12:16Z",
+  "generated_at": "2026-12-23T10:10:47Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -40,41 +40,6 @@
       "ref_city": "Utrecht",
       "distance_km": 109.4,
       "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
-      "id": "a6IPx00000003kHMAQ",
-      "city": "Haastrecht",
-      "title": "Woning in Haastrecht 40 m²",
-      "size_m2": "40",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx00000003kHMAQ",
-      "lat": 52.012228,
-      "lng": 4.8018113,
-      "price_text": "€450,",
-      "description": "Wonen in een pand met een karakteristieke uitstraling? In Haastrecht hebben wij meerdere unieke woonruimtes beschikbaar in een voormalig klooster op basis van tijdelijk verhuur. In totaal zijn er 18 ruimtes te vergeven, variërend in grootte, met oppervlaktes van rond de 40 m². De zelfstandige woonruimtes beschikken over een eigen woonkamer, slaapkamer, keuken en badkamer. De locatie is goed bereikbaar en ligt op korte afstand van het centrum en het openbaar vervoer. Ook de snelweg is eenvoudig te bereiken, wat zorgt voor een goede verbinding met de regio. In de omgeving is voldoende parkeergelegenheid aanwezig. De maandelijkse huur bedraagt €450,- en €150,- servicekosten voor G/W/E. Voor meer informatie kun je contact opnemen met ons kantoor via rotterdam@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/67da38c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY4ZDlkODE1LTdjNzMtNGE1NC05YmRiLTNmY2FhMjdmOWZjNC90aHVtYm5haWxzL2Z1bGwtOWQxNGI3ZTlhYWMuanBn/935c3049-ba2f-4371-8090-8830bceedbce.jpg",
-        "https://p.sharinpix.com/3/9c5ac81/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2QzYzBjOWZlLTRjMTgtNDFkZi04OTYyLTVlMWQ2MzczZjkxYi90aHVtYm5haWxzL2Z1bGwtYzQxZDhjY2UwZGMuanBn/cee7905c-9982-4f2a-8570-f3be18e426ac.jpg",
-        "https://p.sharinpix.com/3/651204a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ3ZTA1YTljLTE3NDQtNGQ3My04YjM2LTNjOGFlNmE5NzFkMy90aHVtYm5haWxzL2Z1bGwtMDJlZmU2MmEyNTAuanBn/b48194cf-1834-44b9-b8be-b9e040c40c74.jpg",
-        "https://p.sharinpix.com/3/fc8fa21/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzg4M2Q5YWM5LTdkYzgtNDM0MC1hYmJmLWY2MWU4Yzk0ODM3Ni90aHVtYm5haWxzL2Z1bGwtNTJiOGQ1Y2JhOGMuanBn/cf51c19f-9a33-4899-bd33-cea6a6f46ec8.jpg",
-        "https://p.sharinpix.com/3/00707c5/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2JmYWJjYTQ5LTMyZTItNDQwNC1iNzM0LTE0ZmM0NDc4OTU3YS90aHVtYm5haWxzL2Z1bGwtOTJmY2QzNzMyZWUuanBn/019e07a1-036b-76dd-94f4-6bbc3ecbbaf7.heic",
-        "https://p.sharinpix.com/3/2bc289c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzMxMmE1NzJiLTM0MjctNDYyZS05MWQ2LTY5MTdkNjMwNWZmNy90aHVtYm5haWxzL2Z1bGwtZWFlM2MxNzA5MWYuanBn/019e0711-5bfc-766e-b12f-dad880d0b772.heic",
-        "https://p.sharinpix.com/3/bb54167/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzM5ZjcwYjU0LWJhYzQtNGFjZi04MzQ5LTVhNWJiYTZiZGFkZi90aHVtYm5haWxzL2Z1bGwtZjBhOGFhZGNmODUuanBn/019e0761-2eb7-701d-9407-0737d2b3044d.heic",
-        "https://p.sharinpix.com/3/1b39d88/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IwMWU1MjQ1LTJhYTAtNDAzMy04NjUzLWMyYmZjMzlhMDM4OC90aHVtYm5haWxzL2Z1bGwtYzUwN2VjMzgzYmIuanBn/019e07a2-d44e-71c7-9467-48f59a2ad0c1.heic",
-        "https://p.sharinpix.com/3/9c746de/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFiMjI3Y2MzLTI5NzQtNGYyNC1hOTRkLWQwNWE0MjQwNWQzZi90aHVtYm5haWxzL2Z1bGwtODM4YzlhOWM3NjQuanBn/019e07a3-9bf5-72d8-b2be-69cf7043fc12.heic",
-        "https://p.sharinpix.com/3/3d252f9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M2Mzk0YWY3LWY2MjQtNGZkMi1iMjM3LTA0NmM0OTFhNTBiZi90aHVtYm5haWxzL2Z1bGwtY2Y1ZGE2YzY2MmUuanBn/019e0711-d990-73c7-8506-b80a3059c74c.heic",
-        "https://p.sharinpix.com/3/df28f14/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhlZWQzM2I3LWZmNTMtNDE2OC05ZWU5LTFlOGNlOWZkOGY4Ni90aHVtYm5haWxzL2Z1bGwtZWI2Mjk4M2M5OWEuanBn/019e0713-c025-7429-b91c-2c458544a8c9.heic",
-        "https://p.sharinpix.com/3/a08f0f4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2RkMThhYjk0LTRhMzMtNDVhMy1iZGE2LTQwMWE5MWQ0N2MzYy90aHVtYm5haWxzL2Z1bGwtMTI4MmE3ZDEyYmQuanBn/019e0713-c027-77ed-86ca-25e2c6d41c94.heic",
-        "https://p.sharinpix.com/3/da60c2b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2JiZjI3ZjFhLTkwOWEtNDRkOS1iODYyLWM0Mjg2NDQzZDE0Zi90aHVtYm5haWxzL2Z1bGwtNTE4MTA4MDdlZTAuanBn/019e0760-e49c-760f-9f35-fe9b0c87d80d.heic",
-        "https://p.sharinpix.com/3/41468eb/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFkMDdhODY4LTE5ZDktNDM1ZC04ZjYyLWFiZjQxZGQyODdiMy90aHVtYm5haWxzL2Z1bGwtZjBhYTI3OGNmNTQuanBn/019e0761-2eaf-715a-ad01-4e9ec2f4df08.heic",
-        "https://p.sharinpix.com/3/0610e4e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzU3NDc1OWFmLTgyOGEtNGYyYy1hOTJkLWNhYzA1OTBhZjlkYS90aHVtYm5haWxzL2Z1bGwtMTU3YTM5MmRhM2IuanBn/019e0761-65ce-759b-8c41-17d35b17f766.heic",
-        "https://p.sharinpix.com/3/e948ee3/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzI1MGUzNzdhLWI2ZGItNDJiYy1hNDYxLTgyMmQzMjhhNmIzOC90aHVtYm5haWxzL2Z1bGwtMWM5ZTMwZjFkMWIuanBn/019e0761-84ad-73be-a586-e8dcd22a6c8c.heic",
-        "https://p.sharinpix.com/3/1fb589c/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzNmMDExZDMyLTVkZmMtNDVkZi04MzA0LTkyZjRhMmU1ZGUwYi90aHVtYm5haWxzL2Z1bGwtNTEwOWZhMTdiYzguanBn/019e07a2-d450-76ae-af05-8a0474e36a5b.heic"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 23.5,
-      "interesting": true,
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
