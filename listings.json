@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:10:47Z",
+  "generated_at": "2026-12-23T17:18:14Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -762,32 +762,6 @@
       "first_seen": "2026-12-11T01:25:42Z"
     },
     {
-      "id": "a6IPx0000001Xd3MAE",
-      "city": "Tiel",
-      "title": "Woonruimte in Tiel 80 m²",
-      "size_m2": "80",
-      "image_url": "https://p.sharinpix.com/3/30348f7/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UwZTg1YjNmLTk0NjMtNDBmZC1iNzIzLWQ3MGUxYjU2MmM3NC90aHVtYm5haWxzL2Z1bGwtYzMxNmE1MzAxZDAuanBn/img_8934.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001Xd3MAE",
-      "lat": 51.8828245,
-      "lng": 5.423464399999999,
-      "price_text": "€537,52",
-      "description": "In Tiel hebben we een mooie zelfstandige woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 80m² beschikt over 2 slaapkamers, keuken, badkamer en een balkon/tuin. Het centrum van Tiel ligt op 5 minuutjes fietsafstand, hier vind je gezellige horeca gelegenheden en winkels. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met de regio. In de buurt is er gratis parkeergelegenheid. De maandelijkse huur bedraagt €537,52 exclusief €50,27 servicekosten en nutsvoorzieningen. Voor meer informatie kun je contact opnemen met ons kantoor in Utrecht via utrecht@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/30348f7/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2UwZTg1YjNmLTk0NjMtNDBmZC1iNzIzLWQ3MGUxYjU2MmM3NC90aHVtYm5haWxzL2Z1bGwtYzMxNmE1MzAxZDAuanBn/img_8934.jpeg",
-        "https://p.sharinpix.com/3/ba59640/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzJkNGIxNjU2LTUxYzktNDczMy1iZjc2LTc1OTkzYzY4ZTYxZS90aHVtYm5haWxzL2Z1bGwtYjdlNmU2M2NjZjMuanBn/img_8968.jpeg",
-        "https://p.sharinpix.com/3/e4c4532/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkxNTc5ZGE2LWQyZWMtNDJmMy1hZTUxLWMxYjg4NTI4OTg5MC90aHVtYm5haWxzL2Z1bGwtNjQwNzkzMThiZjQuanBn/img_8964.jpeg",
-        "https://p.sharinpix.com/3/259b79b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzgzODIxMDY1LTViMzQtNDdmNC05MDJkLTE0M2U3ZjcwZjIxOC90aHVtYm5haWxzL2Z1bGwtY2I1MzYwYTJjZGYuanBn/img_8953.jpeg",
-        "https://p.sharinpix.com/3/ba7859f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzI0ZGU2YmUxLTI0NjYtNDViNi05MzA0LWQzY2ZkMzU5MTU0NC90aHVtYm5haWxzL2Z1bGwtZjJhMjY2NjgzZjMuanBn/img_8948.jpeg",
-        "https://p.sharinpix.com/3/f7d76ba/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhjOTk1M2NkLWM1YTItNGExNy1hN2ZmLWIzN2QyN2FjMmM5NC90aHVtYm5haWxzL2Z1bGwtY2FkYjE5Y2RiNzAuanBn/img_8936.jpeg",
-        "https://p.sharinpix.com/3/d2f2c18/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IwNzc5MzhmLTEzMzUtNGZkOC1hMzAyLWU0NjRkMTE4NTcxMC90aHVtYm5haWxzL2Z1bGwtYjEwNzViODQxYjYuanBn/img_8933.jpeg",
-        "https://p.sharinpix.com/3/d01e85a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzY5NmNjZjljLTZjZTgtNDBkYS04NTAyLWQ3OTVlNjI5MDkzMC90aHVtYm5haWxzL2Z1bGwtZTJmMzQzMTNkNTYuanBn/img_8930.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 31.0,
-      "interesting": false,
-      "first_seen": "2026-12-17T18:35:53Z"
-    },
-    {
       "id": "a6IPx0000001XgHMAU",
       "city": "Hardenberg",
       "title": "Woonruimte in Hardenberg 89 m²",
@@ -829,25 +803,6 @@
       "distance_km": 5.6,
       "interesting": true,
       "first_seen": "2026-12-16T18:17:59Z"
-    },
-    {
-      "id": "a6IPx0000001fvZMAQ",
-      "city": "Rijswijk",
-      "title": "Woonruimte in Rijswijk 60 m²",
-      "size_m2": "60",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001fvZMAQ",
-      "lat": 52.04524139999999,
-      "lng": 4.336092,
-      "price_text": "€498",
-      "description": "In Rijswijk hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 60 m2 beschikt over slaapkamer, keuken, badkamer, apart toilet, balkon, tuin en een berging.  De woning ligt op loop/fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer.  In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €498 exclusief G/W/L en €20,65 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "/servlet/servlet.FileDownload?file=null"
-      ],
-      "ref_city": "Rotterdam",
-      "distance_km": 16.6,
-      "interesting": true,
-      "first_seen": "2026-12-22T18:03:00Z"
     },
     {
       "id": "a6ISi0000002C57MAE",
@@ -901,6 +856,25 @@
       "distance_km": 33.7,
       "interesting": false,
       "first_seen": "2026-12-03T10:07:26Z"
+    },
+    {
+      "id": "a6ISi0000003dT3MAI",
+      "city": "Den Haag",
+      "title": "Woonruimte in Den Haag 53 m²",
+      "size_m2": "53",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000003dT3MAI",
+      "lat": 52.0406617,
+      "lng": 4.2494584,
+      "price_text": "€477,20",
+      "description": "In Den Haag hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 2 -kamer woning van ca. 53 m2 beschikt over 1 slaapkamer, keuken, badkamer, apart toilet, balkon en een berging. De woning ligt op fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €477,20 exclusief G/W/L. Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag  via denhaag@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "/servlet/servlet.FileDownload?file=null"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 20.3,
+      "interesting": true,
+      "first_seen": "2026-12-23T17:18:14Z"
     },
     {
       "id": "a6ISi0000003ji9MAA",
