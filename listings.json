@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:15:51Z",
+  "generated_at": "2026-12-30T15:17:53Z",
   "listings": [
     {
       "id": "a6I4I0000009kyKUAQ",
@@ -414,28 +414,6 @@
       "first_seen": "2026-12-29T11:39:39Z"
     },
     {
-      "id": "a6IPx0000000ua5MAA",
-      "city": "Marum",
-      "title": "Woonruimte in Marum 88 m²",
-      "size_m2": "88",
-      "image_url": "https://p.sharinpix.com/3/61c6755/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdmNjJiNmQwLTgwODItNDNhZS04OWE2LTdlYWQzNWFkNTRkMi90aHVtYm5haWxzL2Z1bGwtNDZhMjI2MTgyMjUuanBn/img_7358.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000ua5MAA",
-      "lat": 53.1471229,
-      "lng": 6.270348800000001,
-      "price_text": "€511,00",
-      "description": "In Marum hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 88 m2 beschikt over minimaal 2 slaapkamers, een keuken, badkamer, apart toilet en een tuin. De woning ligt op 10 minuten loopafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met stad Groningen. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €511,00 exclusief G/W/L en €3,25 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via groningen@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/61c6755/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdmNjJiNmQwLTgwODItNDNhZS04OWE2LTdlYWQzNWFkNTRkMi90aHVtYm5haWxzL2Z1bGwtNDZhMjI2MTgyMjUuanBn/img_7358.jpeg",
-        "https://p.sharinpix.com/3/4a40db9/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzcwYjY2NTJlLTVkZDQtNDZkZi04NjMzLTVhMDUxNjcxNjMxOC90aHVtYm5haWxzL2Z1bGwtMjFmZDIxYzQ2MmYuanBn/img_7356.jpeg",
-        "https://p.sharinpix.com/3/2ba0e18/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhhOGQ1ZWViLWY3ZmItNDM0OS05M2NiLWZkM2Q0ODE2YTkwNC90aHVtYm5haWxzL2Z1bGwtNTFkMzQzOTY0NTYuanBn/img_7380.jpeg",
-        "https://p.sharinpix.com/3/8356ef2/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2QwMWEwYzNlLWIyYmQtNGM0NS1hN2Y4LWZjY2MxZjQ3MmVlZC90aHVtYm5haWxzL2Z1bGwtYTJjYWI1MjQyZmUuanBn/img_7376.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 140.8,
-      "interesting": false,
-      "first_seen": "2026-12-18T13:59:40Z"
-    },
-    {
       "id": "a6IPx0000000vSvMAI",
       "city": "Uithuizen",
       "title": "Woonruimte in Uithuizen 87 m²",
@@ -771,6 +749,28 @@
       "first_seen": "2026-12-15T15:45:08Z"
     },
     {
+      "id": "a6IPx0000001hsXMAQ",
+      "city": "Assen",
+      "title": "Woonruimte in Assen 70 m²",
+      "size_m2": "70",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001hsXMAQ",
+      "lat": 53.006742,
+      "lng": 6.5520491,
+      "price_text": "€475,00",
+      "description": "In Assen hebben wij een mooie woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 4-kamer woning van ca. 70 m2 beschikt over 3 slaapkamers, keuken, badkamer, apart toilet, balkon, en een berging. De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met Groningen. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €475,00 exclusief G/W/L en €9,57 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via Groningen@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/f01235f/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkwNDYxODcwLTI4NWYtNDAwYS1iYWY2LWI1M2I0YjQ5YjdjMy90aHVtYm5haWxzL2Z1bGwtMzM5ZjQ3OGZkNGQuanBn/whatsapp-image-2026-12-30-at-15-27-04-1.jpeg",
+        "https://p.sharinpix.com/3/a72999d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2FmZTQ1ZmY3LTE0ODgtNDQ1NC1hNmRiLTg3ZjQ1N2UyYTE4Yi90aHVtYm5haWxzL2Z1bGwtZGFkMzczMDA3MjMuanBn/whatsapp-image-2026-12-30-at-15-27-02-1.jpeg",
+        "https://p.sharinpix.com/3/d022b44/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2RkZWFiNGNmLTc2MzctNDBlZC1hNGI4LTUzYjkwYWRhNzI3Yi90aHVtYm5haWxzL2Z1bGwtYWQ1ZjFhOGYxOTcuanBn/whatsapp-image-2026-12-30-at-15-27-05-2.jpeg",
+        "https://p.sharinpix.com/3/10b7e1b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzc2MWI5ODE1LTU1MzgtNGIwZC1iNjQ4LTMxZjFlZTVkNDY0Mi90aHVtYm5haWxzL2Z1bGwtZDkxNGU2ZjU5NjQuanBn/whatsapp-image-2026-12-30-at-15-27-05-1.jpeg"
+      ],
+      "ref_city": "Utrecht",
+      "distance_km": 140.5,
+      "interesting": false,
+      "first_seen": "2026-12-30T15:17:53Z"
+    },
+    {
       "id": "a6ISi0000002C57MAE",
       "city": "Rhenen",
       "title": "Woonruimte in Rhenen 74 m²",
@@ -934,32 +934,6 @@
       "distance_km": 109.4,
       "interesting": false,
       "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
-      "id": "a6ISi0000004cEnMAI",
-      "city": "Groningen",
-      "title": "Woonruimte in Groningen 57 m²",
-      "size_m2": "57",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000004cEnMAI",
-      "lat": 53.23297669999999,
-      "lng": 6.566290899999999,
-      "price_text": "€446,00",
-      "description": "In Groningen hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 55 m2 beschikt over 2 slaapkamers, keuken, badkamer, apart toilet, balkon, en een zolder.  De woning ligt op loop/fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid.) De maandelijkse huur bedraagt €446,00 exclusief G/W/L en €11,13 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via groningen@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/5351ecf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzkxZjQ4ZDljLWE2MmEtNGU1OC1hYjQ1LWQyNDFjOTQ4ZDZhZC90aHVtYm5haWxzL2Z1bGwtMmE4NDU0ZmU1NjcuanBn/img_8207.jpeg",
-        "https://p.sharinpix.com/3/c62d5e4/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzBhYjAxMjdkLWY4MzYtNGQzNC05ZDk1LWQxMDNmNzk5Y2U1MS90aHVtYm5haWxzL2Z1bGwtZmM0NGI4MzAzYmEuanBn/img_8200.jpeg",
-        "https://p.sharinpix.com/3/c9ec239/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdkZjBmZGQ5LTVjMGItNDNiMC1iN2UzLTM3N2E0ZWUzYjkwZC90aHVtYm5haWxzL2Z1bGwtYWQyODE4MTk3N2UuanBn/img_8204.jpeg",
-        "https://p.sharinpix.com/3/8a720c7/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E2NjUyNjI1LThlZGEtNDAwOC1iNzU0LWZhMmJmMzg2NWJhOC90aHVtYm5haWxzL2Z1bGwtNjIyMmFjMzhlYmQuanBn/img_8209.jpeg",
-        "https://p.sharinpix.com/3/5a8f04b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzFiNGI5MDdkLTAyYTMtNDZhMi1hMjNjLTVmZDgzMjc5ODlmZi90aHVtYm5haWxzL2Z1bGwtYzY3NWIxMGMyY2MuanBn/img_8213.jpeg",
-        "https://p.sharinpix.com/3/9ad1869/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzU1NWEzMTY5LTY2Y2UtNGU1OC1hZjg1LTM0ZGE1MTA1MGMwZC90aHVtYm5haWxzL2Z1bGwtOTZhN2VmYmMyMzIuanBn/img_8212.jpeg",
-        "https://p.sharinpix.com/3/c8ec042/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzM5NmJkZjY0LTQ1YWUtNDg4Yy05NjEzLTFkNzU0MDQyZWJkYi90aHVtYm5haWxzL2Z1bGwtOGYyZTkzMGFmZmEuanBn/img_8224.jpeg",
-        "https://p.sharinpix.com/3/5eada1a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzliNWZjMzc2LWM0ZDQtNGJlNy04OTIzLWQ3MTBlYWYzMDhjNi90aHVtYm5haWxzL2Z1bGwtNDBlYjNhMmE2NTIuanBn/img_8223.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 160.1,
-      "interesting": false,
-      "first_seen": "2026-12-29T19:09:37Z"
     },
     {
       "id": "a6ISi0000004kCLMAY",
