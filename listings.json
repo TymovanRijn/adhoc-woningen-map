@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-31T01:53:20Z",
+  "generated_at": "2026-12-31T08:53:46Z",
   "listings": [
+    {
+      "id": "a6I4I0000009k8YUAQ",
+      "city": "Rijswijk",
+      "title": "Woonruimte in Rijswijk. 57 m²",
+      "size_m2": "57",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6I4I0000009k8YUAQ",
+      "lat": 52.03895989999999,
+      "lng": 4.3091803,
+      "price_text": "€499,22",
+      "description": "Heb jij affiniteit met de zorg en ben jij op zoek naar een mooie woonruimte? In Rijswijk hebben wij een fijne woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 57 m2 beschikt over 2 slaapkamers, keuken, badkamer en een tuin. De woning ligt op fiets afstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €499,22 exclusief G/W/L en €234,81 servicekosten (incl. voorschot G/W/L.) Voor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "/servlet/servlet.FileDownload?file=null"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 17.2,
+      "interesting": true,
+      "first_seen": "2026-12-31T08:53:46Z"
+    },
     {
       "id": "a6I4I0000009kyKUAQ",
       "city": "Winterswijk",
