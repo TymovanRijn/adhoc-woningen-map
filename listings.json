@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:53:46Z",
+  "generated_at": "2026-12-31T16:57:22Z",
   "listings": [
     {
       "id": "a6I4I0000009k8YUAQ",
@@ -336,27 +336,6 @@
       "first_seen": "2026-11-12T19:06:39Z"
     },
     {
-      "id": "a6IPx0000000njtMAA",
-      "city": "Assen",
-      "title": "Woonruimte in Assen 70 m²",
-      "size_m2": "70",
-      "image_url": "https://p.sharinpix.com/3/a763103/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzEzOTcwZTQwLTJjMzYtNDljNy1iYmNhLWRjYTRlZmE5NGQ4Ny90aHVtYm5haWxzL2Z1bGwtOTRkZWUwMjJmNWYuanBn/01a05c61-6cee-774d-adce-cd06eceb4762.jpg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000000njtMAA",
-      "lat": 53.00708239999999,
-      "lng": 6.550314999999999,
-      "price_text": "€350,00",
-      "description": "In Assen hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 70 m2 beschikt over 2-slaapkamers, keuken, badkamer, apart toilet en een tuin. De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met stad Groningen. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €350,00 exclusief G/W/L en € 9,57 servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via groningen@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/a763103/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzEzOTcwZTQwLTJjMzYtNDljNy1iYmNhLWRjYTRlZmE5NGQ4Ny90aHVtYm5haWxzL2Z1bGwtOTRkZWUwMjJmNWYuanBn/01a05c61-6cee-774d-adce-cd06eceb4762.jpg",
-        "https://p.sharinpix.com/3/58e2bda/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2IyM2RiMDI5LTE0NTMtNGU4MC1hYjg1LTMyZDcxZjBhMzZmOC90aHVtYm5haWxzL2Z1bGwtNTMyNzg4MTBiNTIuanBn/01a05c61-6c5c-7238-a470-a6aba27ef1b5.jpg",
-        "https://p.sharinpix.com/3/197dbdb/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhlYzBkOGY1LTUwODUtNDU0NS04YWUzLTBkNDU2M2JkYjhiYy90aHVtYm5haWxzL2Z1bGwtMDllN2NkNTYyMDcuanBn/01a05c61-6cc8-719a-89c2-cd569c1c4fb4.jpg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 140.4,
-      "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
       "id": "a6IPx0000000nlVMAQ",
       "city": "Vroomshoop",
       "title": "Woning in Vroomshoop 89 m²",
@@ -541,25 +520,6 @@
       "distance_km": 114.3,
       "interesting": false,
       "first_seen": "2026-12-15T15:45:08Z"
-    },
-    {
-      "id": "a6IPx0000001CojMAE",
-      "city": "Assen",
-      "title": "Woonruimte in Assen 100 m²",
-      "size_m2": "100",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001CojMAE",
-      "lat": 53.0080986,
-      "lng": 6.5502528,
-      "price_text": "€475,00",
-      "description": "In Assen hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze woning van ca. 100 m2 beschikt over meerdere slaapkamers, keuken, badkamer, apart toilet en een tuin. De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met stad Groningen. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €475,00 exclusief G/W/L en servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via groningen@adhocbeheer.nl . Meer woningen bekijken? Klik hier!",
-      "images": [
-        "/servlet/servlet.FileDownload?file=null"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 140.5,
-      "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
     },
     {
       "id": "a6IPx0000001HBhMAM",
@@ -768,6 +728,32 @@
       "first_seen": "2026-12-15T15:45:08Z"
     },
     {
+      "id": "a6IPx0000001g3dMAA",
+      "city": "Den Haag",
+      "title": "Woonruimte in Den Haag 78 m²",
+      "size_m2": "78",
+      "image_url": "https://p.sharinpix.com/3/8e92e49/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M4MjZjMmVlLTA2NzktNDM2ZC05ZDJkLWMyOTAxOTNmYzAxYS90aHVtYm5haWxzL2Z1bGwtYWM0NWY4NDcyMjEuanBn/2852c702-c677-4a78-954d-31a09ff44284.jpg",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001g3dMAA",
+      "lat": 52.0425979,
+      "lng": 4.251714,
+      "price_text": "€498,20",
+      "description": "In Den Haag hebben wij een leuke woonruimte beschikbaar op basis van tijdelijk verhuur. Deze 3-kamer woning van ca. 78 m2 beschikt over 2 slaapkamers, keuken, badkamer, apart toilet, balkon en een berging etc. De woning ligt op loop/fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. In de buurt is er voldoende parkeergelegenheid.) De maandelijkse huur bedraagt €498,20 exclusief G/W/L enVoor meer informatie kun je contact opnemen met ons kantoor in Den Haag via denhaag@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
+      "images": [
+        "https://p.sharinpix.com/3/8e92e49/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M4MjZjMmVlLTA2NzktNDM2ZC05ZDJkLWMyOTAxOTNmYzAxYS90aHVtYm5haWxzL2Z1bGwtYWM0NWY4NDcyMjEuanBn/2852c702-c677-4a78-954d-31a09ff44284.jpg",
+        "https://p.sharinpix.com/3/1ee8b5d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2I2ZmMxMTJhLWRhNzgtNGM4NS05MTdkLTljOTRkZGY0MDk4Zi90aHVtYm5haWxzL2Z1bGwtNDBkNjM4NTI5NDQuanBn/9528abd5-7e82-43c0-ab5a-7328ff7b763f.jpg",
+        "https://p.sharinpix.com/3/dc3b3cf/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzBjYzE0OTRhLTk3ZTUtNDUzNS1iM2EwLTE4N2I5NmM0NTE3Ny90aHVtYm5haWxzL2Z1bGwtOGZkOTQwNTdhYTAuanBn/d06242b4-b032-4218-a491-c9f646247da2.jpg",
+        "https://p.sharinpix.com/3/cb5010a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2M3OWZjODlkLWNhZjItNGQzZC05YjUwLTIxYTZlMzAzODhlYS90aHVtYm5haWxzL2Z1bGwtMWFlYzcwYmVmYjcuanBn/7c8cbca5-8db8-487d-b353-fb2ecacd169c.jpg",
+        "https://p.sharinpix.com/3/e3aa003/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzllNzk3YWM2LTAyOTMtNDc5Ny05MjkyLTNiMWUyY2Y4OWE5Yi90aHVtYm5haWxzL2Z1bGwtODZmNzlkZDQ0YWUuanBn/0caea49b-a535-48be-ba10-78740cb46970.jpg",
+        "https://p.sharinpix.com/3/50db38a/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2QzNDc4NjFlLTUxMmMtNDk2Ni04ZTI2LThiMDljN2Y4NmRmOC90aHVtYm5haWxzL2Z1bGwtMmYwZTFkODUxMDYuanBn/68e6880a-928e-46d7-808f-90abb06b452d.jpg",
+        "https://p.sharinpix.com/3/3570b6b/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzdjMjc5NmViLTFiOTAtNDMwNC05YTJkLWI5NmIyMGYwNTI0OC90aHVtYm5haWxzL2Z1bGwtYTViNjZmZjg0M2UuanBn/59ea6d8f-6141-424b-aba5-ef32776f3e5d.jpg",
+        "https://p.sharinpix.com/3/0ffcf2d/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzJiMmNlY2YxLTIzZWQtNDE2MC1hYTg1LThmODlhMWIyYjA5Mi90aHVtYm5haWxzL2Z1bGwtNTE3ZjM1ODg5NjMuanBn/e0168fe9-7c7f-4597-af4e-0715e4a00c09.jpg"
+      ],
+      "ref_city": "Rotterdam",
+      "distance_km": 20.3,
+      "interesting": true,
+      "first_seen": "2026-12-31T16:57:22Z"
+    },
+    {
       "id": "a6IPx0000001hsXMAQ",
       "city": "Assen",
       "title": "Woonruimte in Assen 70 m²",
@@ -790,25 +776,23 @@
       "first_seen": "2026-12-30T15:17:53Z"
     },
     {
-      "id": "a6ISi0000002C57MAE",
-      "city": "Rhenen",
-      "title": "Woonruimte in Rhenen 74 m²",
-      "size_m2": "74",
-      "image_url": "https://p.sharinpix.com/3/1fa13dd/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E2Y2E3ZDI3LTY4MjUtNDg0Ni04MmIwLWIxNTc1MGY1NmU1YS90aHVtYm5haWxzL2Z1bGwtNTdhM2VhODE3NDguanBn/img_1062.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000002C57MAE",
-      "lat": 51.9603008,
-      "lng": 5.5658658,
-      "price_text": "€415,",
-      "description": "Wonen in Rhenen? Dit is jouw kans! In Rhenen hebben wij meerdere leuke woonruimtes beschikbaar op basis van tijdelijke verhuur. De woningen variëren in oppervlakte van ca. 45 m² tot 70 m² en zijn deels voorzien van prima vloeren. De indeling bestaat uit een woonkamer, slaapkamer, keuken en badkamer. De woningen liggen op loopafstand van het station, supermarkt en diverse winkels. Ook zijn de uitvalswegen naar Wageningen en Veenendaal binnen enkele autominuten te bereiken. De maandelijkse huur bedraagt tussen de €415,- en €500,- exclusief nutsvoorzieningen en ca. €30,- servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Arnhem via arnhem@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
+      "id": "a6IPx0000001i0bMAA",
+      "city": "Nijmegen",
+      "title": "Woonruimte in [PLAATSNAAM] 85 m²",
+      "size_m2": "85",
+      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
+      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6IPx0000001i0bMAA",
+      "lat": 51.8289476,
+      "lng": 5.8156273,
+      "price_text": null,
+      "description": "In [PLAATSNAAM] hebben wij een [fijne/leuke/mooie/unieke] woonruimte beschikbaar op basis van tijdelijk verhuur. Deze [AANTAL]-kamer woning van ca. [AANTAL] m2 beschikt over [… slaapkamers, keuken, badkamer, apart toilet, balkon, tuin, een berging etc.].   [Schrijf een zin over de stad, dorp of buurt]. De woning ligt op [loop/fiets]afstand van [diverse winkels, supermarkten, horeca en het openbaar vervoer]. (Optioneel: De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met [STAD X/de regio]. In de buurt is er [gratis/voldoende] parkeergelegenheid.)   De maandelijkse huur bedraagt €[PRIJS] [exclusief/inclusief] G/W/L en €[PRIJS] servicekosten.  Voor meer informatie kun je contact opnemen met ons kantoor in [PLAATSNAAM] via [PLAATSNAAM]@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
       "images": [
-        "https://p.sharinpix.com/3/1fa13dd/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2E2Y2E3ZDI3LTY4MjUtNDg0Ni04MmIwLWIxNTc1MGY1NmU1YS90aHVtYm5haWxzL2Z1bGwtNTdhM2VhODE3NDguanBn/img_1062.jpeg",
-        "https://p.sharinpix.com/3/bd689af/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2ZlNjMzOGUyLWI4YjItNGZhYS1iNjczLWVmMzBjYTc1NzI3Zi90aHVtYm5haWxzL2Z1bGwtZjA2M2VjMzA3N2EuanBn/img_1069.jpeg",
-        "https://p.sharinpix.com/3/893237e/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzU5ZDI1MjMzLTdkMTUtNGFkNy1iMjBlLWNjNzEyZTY3MDhhOS90aHVtYm5haWxzL2Z1bGwtYjg2MjMzODhkMmQuanBn/img_1072.jpeg"
+        "/servlet/servlet.FileDownload?file=null"
       ],
       "ref_city": "Utrecht",
-      "distance_km": 33.7,
+      "distance_km": 55.8,
       "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
+      "first_seen": "2026-12-31T16:57:22Z"
     },
     {
       "id": "a6ISi0000002nuHMAQ",
@@ -890,47 +874,6 @@
       "distance_km": 23.0,
       "interesting": true,
       "first_seen": "2026-12-28T21:03:11Z"
-    },
-    {
-      "id": "a6ISi0000003ji9MAA",
-      "city": "Leek",
-      "title": "Woonruimte in Leek 78 m²",
-      "size_m2": "78",
-      "image_url": "/resource/1760432263000/CommunityAssets/images/nopicture.gif",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000003ji9MAA",
-      "lat": 53.15911490000001,
-      "lng": 6.3864959,
-      "price_text": "€489,88",
-      "description": "In Leek hebben wij een fijne woonruimte beschikbaar op basis van tijdelijke verhuur. Deze 3-kamer woning van ca. 78 m² beschikt over een ruime woonkamer, twee slaapkamers, een keuken, badkamer, apart toilet en een riante tuin, ideaal voor een stel met groene vingers. Leek is een gezellig dorp met een gemoedelijke sfeer en diverse voorzieningen. De woning ligt op fietsafstand van winkels, supermarkten, horeca en sportaccommodaties. De snelweg is makkelijk te bereiken, wat zorgt voor een goede verbinding met Groningen en Assen. In de buurt is er voldoende parkeergelegenheid. De maandelijkse huur bedraagt €489,88 exclusief G/W/L en servicekosten. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via groningen@adhocbeheer.nl Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/b9990db/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ4YzQwMDU4LTUzZDEtNGJkOS1iNTQxLTBlYjVkOGE5YjVmYy90aHVtYm5haWxzL2Z1bGwtM2VjNmY1MzkwY2UuanBn/img-20250715-wa0086.jpg",
-        "https://p.sharinpix.com/3/c0d4c45/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzhmODBjNTYwLWU5MDgtNGNkNS05NjI1LWExMWNkMmFiNDk2Zi90aHVtYm5haWxzL2Z1bGwtZTIwOWYyYTNjYjEuanBn/img-20250715-wa0054.jpg",
-        "https://p.sharinpix.com/3/f5f8e96/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2VjYjM0MDU3LTk3MTktNDJlYy05YThkLWE0MzliZmI5ZTY3Zi90aHVtYm5haWxzL2Z1bGwtZWJkMjc1ZmQyMmMuanBn/img-20250715-wa0042.jpg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 146.3,
-      "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
-    },
-    {
-      "id": "a6ISi0000004I9dMAE",
-      "city": "Haren",
-      "title": "Woonruimte in Haren 95 m²",
-      "size_m2": "95",
-      "image_url": "https://p.sharinpix.com/3/daab4cd/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Q3NTYxZTllLWUyZDItNDc2My04ODhlLTVjMmI4OWUwNzY3My90aHVtYm5haWxzL2Z1bGwtMjczZmQ0OWMzNWQuanBn/img_6673.jpeg",
-      "url": "https://www.mijnadhoc.nl/CommunityUnit?Id=a6ISi0000004I9dMAE",
-      "lat": 53.174286,
-      "lng": 6.609559,
-      "price_text": "€ 205,",
-      "description": "In Haren hebben wij een mooie woonruimte beschikbaar op basis van antikraak. Deze woning heeft een oppervlakte van ca. 95 m2. De woning ligt op fietsafstand van diverse winkels, supermarkten, horeca en het openbaar vervoer. Daarnaast is de stad Groningen snel te bereiken. De maandelijkse vergoeding bedraagt € 205,- exclusief G/W/L. Voor meer informatie kun je contact opnemen met ons kantoor in Groningen via groningen@adhocbeheer.nl. Meer woningen bekijken? Klik hier!",
-      "images": [
-        "https://p.sharinpix.com/3/daab4cd/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzL2Q3NTYxZTllLWUyZDItNDc2My04ODhlLTVjMmI4OWUwNzY3My90aHVtYm5haWxzL2Z1bGwtMjczZmQ0OWMzNWQuanBn/img_6673.jpeg",
-        "https://p.sharinpix.com/3/03b08e5/YXBwLnNoYXJpbnBpeC5jb20vaW1hZ2VzLzQ2ZDU3YjdiLTNlNjgtNGRmMS05YjhjLTAzM2NkNzAyNjk4OC90aHVtYm5haWxzL2Z1bGwtMDRhYjMyOTEwOWEuanBn/img_6668.jpeg"
-      ],
-      "ref_city": "Utrecht",
-      "distance_km": 156.9,
-      "interesting": false,
-      "first_seen": "2026-11-12T19:06:39Z"
     },
     {
       "id": "a6ISi0000004O5NMAU",
